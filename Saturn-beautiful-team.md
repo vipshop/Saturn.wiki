@@ -6,7 +6,7 @@ They are:
 * Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)
 * Developer: Chembo Huang (chemboking@qq.com)
 * Developer: Xiaopeng He (hebelala@qq.com) 
-* Developer: Jaunying Yang (531948963@qq.com)
+* Developer: Juanying Yang (531948963@qq.com)
 * Tester: Gilbert Guo (360578526@qq.com)
 * Tester: Ivy Li (lixiaojuan2009@gmail.com)
 
