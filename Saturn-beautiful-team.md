@@ -1,0 +1,20 @@
+# Saturn's beautiful team
+
+The original saturn's team members all come from VIP.COM's infrastructure department Guangzhou branch. 
+The team is not just setup by developers. It is built by all the roles 
+
+They are:
+* TPM(Technical Product Manager): Duff Qiu (duffqiu@gmail.com)
+* Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)
+* Developer: Chembo Huang (chemboking@qq.com)
+* Developer: Xiaopeng He (hebelala@qq.com) 
+* Developer: Jaunying Yang (531948963@qq.com)
+* Tester: Gilbert Guo (360578526@qq.com)
+* Tester: Ivy Li (lixiaojuan2009@gmail.com)
+
+The special consultant Architects:
+* Calvin Xiao (228013@qq.com)
+* David Wang (wzhx1978@gmail.com)
+
+We also welcome other committers join us to make Saturn more better!
+If you have any ideas, please raise the issue(s) and send us the Pull Request!
