@@ -1,5 +1,3 @@
-# Saturn's beautiful team
-
 The original saturn's team members all come from VIP.COM's infrastructure department Guangzhou branch. 
 The team is not just setup by developers. It is built by all the roles 
 
