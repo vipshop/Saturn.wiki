@@ -5,13 +5,17 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 首先我们使用Elastic Job的时间节点比较早，Elastic Job那时还在密集开发中。其次是我们唯品会内部对于任务调度的需求和当当有不少差异的地方，如我们需要支持秒级调度，需要支持消息调度，需要本地类型作业等等，更重要的是我们需要兼容原有的的PHP的CRON TABLE模式的作业，这个正是当时Elastic Job不支持的地方。再者，我们的运维管理模式与当当还是有许多不同之处，这个对于我们系统的功能设计也带来了影响。如我们的物理机体系的单进程管理模式，如何能高效的利用资源和增强作业的容错性等方面这些都是我们需要重点考虑的地方。当时Elastic Job难以在短时间内在开源版本提供给我们，所以以Elastic Job做为Saturn的Code base成为了我们的选择。当然这中间Elastic Job的开发者们给了我们很大打帮助和支持，在此一并感谢！
 
 ## Saturn基于Elastic Job的主要改动点和增强点
----
+
 #### 管理控制台(Console)功能增强
+---
+
+控制台的功能变更和功能增强主要的指导思想是符合我们自己的运维管理思路为主。因为从运维管理的角度看
 
 ##### 监控管理
 ##### 执行节点管理 
 ##### 作业管理
 ##### 资源调度平衡
+##### 多Zookeeper集群的支持
 
 #### 执行节点(Executor)功能增强
 ---
@@ -24,5 +28,4 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 
 #### 容器化支持
 ---
-
 
