@@ -14,5 +14,9 @@ Special consultant Architects:
 * Calvin Xiao (228013@qq.com)
 * David Wang (wzhx1978@gmail.com)
 
+Committers outside vip.com
+* <join us>
+* <join us>
+
 We welcome other committers to join us to make Saturn better and better!
 If you have any ideas, please raise the issue(s) and send us the Pull Request!
