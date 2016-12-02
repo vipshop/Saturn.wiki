@@ -19,7 +19,6 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 - Job Dashboard: 展示一个命名空间下不同状态的作业数(ready, running, stopped, stopping)，以及每个作业的成功率。运维人员可以快速定位错误率高的作业。
 - Job List: 重点增加了作业的启动时间以及下次启动的预估，同时展示了对应的分片落在那台机器上等。
 
-##### 执行节点管理 
 ##### 作业管理
 ##### 资源调度平衡
 ##### 多Zookeeper集群的支持
