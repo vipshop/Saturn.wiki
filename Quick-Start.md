@@ -1,4 +1,6 @@
-Run demo/quickstart.bat if using Windows, demo/quickstart.sh for Linux/Unix/MacOS.  This batch/shell will do the following things：
+Run demo/quickstart.bat if using Windows, demo/quickstart.sh for Linux/Unix/MacOS.  
+
+This script will do the following things：
 
 * start an embedded zookeeper at port 2182.
 * start the Saturn Console where you can see the jobs and executors.
