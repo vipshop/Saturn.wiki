@@ -20,6 +20,8 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 - Job List: 重点增加了作业的启动时间以及下次启动的预估，同时展示了对应的分片落在那台机器上等。
 
 ##### 作业管理
+作业管理出了做基本的配置之外，我们还提供了更多的丰富的管理功能，帮助业务快速上线以及日常管理
+
 ##### 资源调度平衡
 ##### 多Zookeeper集群的支持
 
