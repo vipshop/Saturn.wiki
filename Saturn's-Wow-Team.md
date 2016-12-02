@@ -7,6 +7,7 @@ They are:
 * Developer: Chembo Huang (chemboking@qq.com)
 * Developer: Xiaopeng He (hebelala@qq.com) 
 * Developer: Juanying Yang (531948963@qq.com)
+* Docker Developer: Jamin Li (jaminlai@163.com)
 * Tester: Gilbert Guo (360578526@qq.com)
 * Tester: Ivy Li (lixiaojuan2009@gmail.com)
 
