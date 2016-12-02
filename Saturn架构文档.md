@@ -160,6 +160,7 @@ Saturn通过统一的控制台进行全部域及全部作业的配置，执行�
 执行结点下线流程
 
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/offline.png" width="650">
+
 步骤说明：
 
 |名称 | 说明  |
