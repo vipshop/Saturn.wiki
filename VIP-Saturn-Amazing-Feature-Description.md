@@ -14,8 +14,10 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 ##### 监控管理
 作业运行时的监控管理对于运维而言是很重要的，如何帮助运维能一眼看到图标就能判断出作业是否有问题，或者存在风险尤为重要。所以我们为执行节点(Executor)和作业提供了Dashboard视图。
 
-- Executor Dashboard: 展示一个命名空间下online和offline的executor的数量，并展示每个executor的运行作业负荷情况已经作业分片列表。运维人员可以通过该试图立即判断出是否有executor下限，是否某个executor负荷过重造成风险等等。
-- 
+- Executor Dashboard: 展示一个命名空间下online和offline的executor的数量，并展示每个executor的运行作业负荷情况已经作业分片列表。运维人员可以通过该试图立即判断出是否有executor下线，是否某个executor负荷过重造成风险等等。
+- Executor List: 重点增加了Executor版本的监控，以及启动时间的监控。例如从启动时间可以看出Executor是否被重启了、是否用错了版本等。
+- Job Dashboard: 展示一个命名空间下不同状态的作业数(ready, running, stopped, stopping)，以及每个作业的成功率。运维人员可以快速定位错误率高的作业。
+- Job List: 重点增加了作业的启动时间以及下次启动的预估，同时展示了对应的分片落在那台机器上等。
 
 ##### 执行节点管理 
 ##### 作业管理
@@ -33,4 +35,3 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 
 #### 容器化支持
 ---
-
