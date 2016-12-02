@@ -146,7 +146,8 @@ Saturn通过统一的控制台进行全部域及全部作业的配置，执行�
 
 ##4.3 关键流程##
 执行结点上线流程
-<img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/online.png" width="450">
+
+<img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/online.png" width="650">
 
 步骤说明：
 
@@ -157,7 +158,8 @@ Saturn通过统一的控制台进行全部域及全部作业的配置，执行�
 | 分片加载 | 执行结点从/a.vip.vip.com/$Jobs/job_01(这里为jobName)/leader/sharding/necessary结点读取重新加载指令，如果大于0，则重新加载分片；作业的全部执行结点会选举出一个leader，并由leader进行分片重载，过程如下：从/a.vip.vip.com/$SaturnExecutors/sharding/content结点读取最新的分片信息,找出属于本作业的各个执行结点分片信息，并写入/a.vip.vip.com/$Jobs/job_01/servers/executor_001(执行结点名称)/sharding结点。|
 
 执行结点下线流程
-<img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/offline.png" width="450">
+
+<img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/offline.png" width="650">
 步骤说明：
 
 |名称 | 说明  |
