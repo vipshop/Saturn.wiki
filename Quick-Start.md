@@ -1,4 +1,5 @@
-Run bin/quickstart.bat if using Windows, bin/quickstart.sh for Linux/Unix.  This batch/shell will do the following things：
+Run demo/quickstart.bat if using Windows, demo/quickstart.sh for Linux/Unix/MacOS.  This batch/shell will do the following things：
+
 * start an embedded zookeeper at port 2182.
 * start the Saturn Console where you can see the jobs and executors.
 * start one Saturn Executor which will run the jobs in it.
