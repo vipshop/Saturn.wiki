@@ -68,3 +68,9 @@ saturn executor启动时会扫描 saturn目录的同级目录下的apps目录并
 
 以上面的命令启动后，exeucutor会从/apps/jobs中寻找作业实现类。
 
+##2.7 executor日志##
+exeucutor启动之后，日志默认保存在/apps/logs/saturn/{namespace}/{executorname}-{ip}/目录下；
+可以通过启动参数修改日志保存路径，具体参数为：
+
+    bin/saturn-executor.sh start -n saturn-it.vip.com -e executor_001 -Dsaturn.log.dir=/apps/logs/otherdir
+
