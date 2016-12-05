@@ -1,5 +1,15 @@
-Run Saturn-docker/quickstart-docker.sh in Linux/Unix/MacOS.
+The docker demo only for Linux/Unix/MacOS.
 
+### How to run the demo
+```
+$git clone https://github.com/vipshop/Saturn
+$git checkout develop
+$cd /saturn-docker/
+$chmod +x quickstart-docker.sh
+$ ./quickstart-docker.sh
+```
+
+### Description
 This script will do the following things：
 - Build the demo initialization image based on the office OpenJDK7 image
 - Build the Saturn Console image based on the office OpenJDK7 image
