@@ -1,4 +1,4 @@
-#部署前准备#
+#1 部署前准备#
 硬件准备
 
 1台linux服务器
@@ -7,7 +7,7 @@
 
 jdk >= 1.7
 
-#开始部署#
+#2 开始部署#
 
 ##2.1 安装jdk##
 从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk1.7，并安装。
