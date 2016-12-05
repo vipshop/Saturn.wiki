@@ -17,7 +17,7 @@ Special consultant Architects:
 
 Committers outside vip.com
 * Liang Zhang (terrymanu@163.com) from DangDang
-* 
+* _<Your Name>_
 
 We welcome other committers to join us to make Saturn better and better!
-If you have any ideas, please raise the issue(s) and send us the Pull Request!
+If you have any idea(s), please raise the issue(s) and send us the Pull Request!
