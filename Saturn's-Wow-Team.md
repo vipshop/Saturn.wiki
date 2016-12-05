@@ -16,8 +16,8 @@ Special consultant Architects:
 * David Wang (wzhx1978@gmail.com)
 
 Committers outside vip.com
-* Liang Zhang (terrymanu@163.com) from DangDang
-* _<Your Name>_
+- Liang Zhang (terrymanu@163.com) from DangDang
+- _<Your Name>_
 
 We welcome other committers to join us to make Saturn better and better!
 If you have any idea(s), please raise the issue(s) and send us the Pull Request!
