@@ -1,4 +1,4 @@
-Run demo/quickstart.bat if using Windows, demo/quickstart.sh for Linux/Unix/MacOS.  
+Run quickstart/quickstart.bat if using Windows, quickstart/quickstart.sh for Linux/Unix/MacOS.  
 
 This script will do the following things：
 
@@ -7,3 +7,8 @@ This script will do the following things：
 * start one Saturn Executor which will run the jobs in it.
 * create a java job and start it.
 * visit [http://localhost:9088](http://localhost:9088) and enjoy it.
+
+PreRequirments:
+
+1. Java 7.0+
+1. Maven 3.0.4 +
