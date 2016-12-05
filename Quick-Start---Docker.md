@@ -4,7 +4,7 @@ The docker demo only for Linux/Unix/MacOS.
 ```
 $git clone https://github.com/vipshop/Saturn
 $git checkout develop
-$cd /saturn-docker/
+$cd Saturn/saturn-docker/
 $chmod +x quickstart-docker.sh
 $ ./quickstart-docker.sh
 ```
