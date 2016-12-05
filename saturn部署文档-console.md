@@ -1,0 +1,63 @@
+#1. 部署前准备#
+
+硬件准备：
+一台linux服务器
+
+软件准备:
+
+zookeeper >= 3.4.6
+
+jdk >= 1.7
+
+#2. 开始部署#
+##2.1 安装jdk##
+从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk1.7，并安装。
+##2.2 安装zookeeper
+从http://zookeeper.apache.org/releases.html#download 下载3.4.6版本的zookeeper，并安装。
+安装完之后，启动zookeeper，们假设zookeeper的监听IP和端口为：zkip:2181。
+
+!注意：实际部署过程中请将zkip替换为正确的ip，2181替换正确的端口。
+
+##2.3 下载console##
+从https://oss.sonatype.org/content/repositories/snapshots/com/vip/saturn/saturn-console 下载最新的saturn-console，
+得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
+
+##2.3 准备域配置json文件##
+域配置json文件用于定义saturn系统中的namespace，以及其所属组，以及ZK的连接串，格式如下：
+
+
+    [
+        {
+            "nameAndNamespace":"/name/namespace",
+            "zkAddressList":"ip:port"
+        }
+    ]
+
+nameAndNamespace：namespace以及其所属组的定义，上例中的name是所属组。关于namespace的解析，参见 [Saturn架构文档的术语定义](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)。
+
+zkAddressList: zk连接字符串
+
+我们在此先准备一个域名称为 saturn-it.vip.com，它所属的组名称为 测试组， 这个域使用的ZK地址为zkip:2181，那么我们的json文件内容如下：
+
+
+    [
+        {
+            "nameAndNamespace":"/测试组/saturn-it.vip.com",
+            "zkAddressList":"zkip:2181"
+        }
+    ]
+
+我们把它保存在某个路径，比如/apps/saturn/config/regcenter.json
+
+##2.4 配置环境变量，指向刚刚创建的json文件##
+
+    export REG_CENTER_JSON_PATH=/apps/saturn/config/regcenter.json
+
+##2.5 启动saturn console##
+    cd /apps/saturn-console
+    
+    java -jar saturn-console-{version}.jar > ./saturn-console-opensource-start.log 2>&1 &
+ 
+访问http://{ip}:9088 即可看到saturn控制台。其中ip指的是console安装的机器的IP。
+
+至此,saturn console部署完成!
