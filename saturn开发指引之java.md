@@ -4,19 +4,23 @@
 #2. 添加maven依赖#
 添加dependency
 
+```
     		<dependency>
         <groupId>com.vip.saturn</groupId>
         <artifactId>saturn-job-api</artifactId>
         <version>master-SNAPSHOT</version>
     </dependency>  
+```
 
 以及plugin
 
+```
     <plugin>
     	    		<groupId>com.vip.saturn</groupId>
     	    		<artifactId>saturn-plugin</artifactId>
     	    	<version>master-SNAPSHOT</version>
     	</plugin>
+```
 
 #2. 开发作业实现类#
 
