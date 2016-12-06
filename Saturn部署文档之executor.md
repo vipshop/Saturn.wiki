@@ -10,7 +10,7 @@ jdk >= 1.7
 #2 开始部署#
 
 ##2.1 安装jdk##
-从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk1.7，并安装。
+从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk，并安装。
 
 ##2.2 获取executor##
 从https://oss.sonatype.org/content/repositories/snapshots/com/vip/saturn/saturn-executor/ 下载最新的saturn-executor，
