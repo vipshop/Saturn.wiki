@@ -85,4 +85,4 @@ getObject：作业工厂方法，saturn在初始化时会调用这个方法来�
 
     mvn saturn:zip
 
-得到**-app.zip的一个压缩包，参照[saturn部署指引]()
+得到**-app.zip的一个压缩包，参照[saturn Executor部署指引](https://github.com/vipshop/Saturn/wiki/Saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bexecutor)
