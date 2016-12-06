@@ -14,7 +14,7 @@
 
     <plugin>
     	    		<groupId>com.vip.saturn</groupId>
-    	    		<artifactId>saturn-job-plugin</artifactId>
+    	    		<artifactId>saturn-plugin</artifactId>
     	    	<version>master-SNAPSHOT</version>
     	</plugin>
 
