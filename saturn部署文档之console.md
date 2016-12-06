@@ -24,7 +24,7 @@ jdk >= 1.7
 得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
 
 ##2.3 准备域配置json文件##
-域配置json文件用于定义saturn系统中的namespace，以及其所属组，以及ZK的连接串，格式如下：
+域配置json文件用于定义saturn系统中的组织名，namespace，以及ZK的连接串，格式如下：
 
 
     [
@@ -34,7 +34,7 @@ jdk >= 1.7
         }
     ]
 
-nameAndNamespace：namespace以及其所属组的定义，上例中的name是所属组。关于namespace的解析，参见 [Saturn架构文档的术语定义](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)。
+nameAndNamespace：namespace以及其所属组织名的定义，上例中的name是织名。关于namespace和组织名的解释，参见 [Saturn架构文档的术语定义](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)。
 
 zkAddressList: zk连接字符串
 
