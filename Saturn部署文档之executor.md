@@ -58,7 +58,7 @@ saturn executor启动时会扫描 saturn目录的同级目录下的apps目录并
         -lib
         -saturn-executor.jar
         -demo_script
-    apps
+    app
         -lib/xxxxx.jar
         -lib/xxxxx.jar
 
