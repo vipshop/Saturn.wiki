@@ -15,11 +15,11 @@
 以及plugin
 
 ```
-    <plugin>
-    	    		<groupId>com.vip.saturn</groupId>
-    	    		<artifactId>saturn-plugin</artifactId>
-    	    	<version>master-SNAPSHOT</version>
-    	</plugin>
+<plugin>
+  <groupId>com.vip.saturn</groupId>
+  <artifactId>saturn-plugin</artifactId>
+  <version>master-SNAPSHOT</version>
+</plugin>
 ```
 
 #2. 开发作业实现类#
