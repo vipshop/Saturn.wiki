@@ -1,15 +1,15 @@
 #1. 开发前准备#
 请先阅读[saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3) 了解saturn工作原理
 
-#2. 添加maven依赖#
+#2. 添加maven依赖
 添加dependency
 
 ```
-    		<dependency>
-        <groupId>com.vip.saturn</groupId>
-        <artifactId>saturn-job-api</artifactId>
-        <version>master-SNAPSHOT</version>
-    </dependency>  
+		<dependency>
+    <groupId>com.vip.saturn</groupId>
+    <artifactId>saturn-job-api</artifactId>
+    <version>master-SNAPSHOT</version>
+</dependency>  
 ```
 
 以及plugin
