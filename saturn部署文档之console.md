@@ -12,7 +12,7 @@ jdk >= 1.7
 
 #2. 开始部署#
 ##2.1 安装jdk##
-从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk1.7，并安装。
+从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk，并安装。
 ##2.2 安装zookeeper
 从http://zookeeper.apache.org/releases.html#download 下载3.4.6版本的zookeeper，并安装。
 安装完之后，启动zookeeper，们假设zookeeper的监听IP和端口为：zkip:2181。
