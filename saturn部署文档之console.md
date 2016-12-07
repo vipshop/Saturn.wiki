@@ -34,11 +34,11 @@ jdk >= 1.7
         }
     ]
 
-nameAndNamespace：namespace以及其所属组织名的定义，上例中的name是织名。关于namespace和组织名的解释，参见 [Saturn架构文档的术语定义](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)。
+nameAndNamespace：namespace以及其所属组织名的定义，上例中的name是组织名。关于namespace和组织名的解释，参见 [Saturn架构文档的术语定义](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)。
 
 zkAddressList: zk连接字符串
 
-我们在此先准备一个域名称为 saturn-it.vip.com，它所属的组名称为 测试组， 这个域使用的ZK地址为zkip:2181，那么我们的json文件内容如下：
+我们在此先准备一个域名称为 saturn-it.vip.com，它所属的组织名为 测试组， 这个域使用的ZK地址为zkip:2181，那么我们的json文件内容如下：
 
 
     [
