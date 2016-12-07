@@ -35,7 +35,7 @@
 	        }
 
         	public static Object getObject(){
-		            //TODO 这里可以做一些初始化，比如初始化spring，初始化数据库连接池等,1.1.3开始可用
+		            //TODO 这里可以做一些初始化，比如初始化spring，初始化数据库连接池等
 		            return new DemoJob();
         	}
     }
