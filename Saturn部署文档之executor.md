@@ -51,7 +51,7 @@ executor启动时会从环境变量VIP_SATURN_ZK_CONNECTION读取ZK连接字符�
 把开发好的shell脚本放在某一个目录，比如/apps/saturn/shell目录，然后通过 console 添加作业即可。
 
 ##2.5 部署java作业##
-saturn executor启动时会扫描 saturn目录的同级目录下的apps目录并加载这个目录下所有的jar包定义的类(关于这个原理，请参考[Saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3) )，因此可以把开发好的jar包及其依赖包一起放在 apps目录，目录结构如下：
+saturn executor启动时会扫描 saturn目录的同级目录下的apps目录并加载这个目录下（含子目录)所有的jar包定义的类(关于这个原理，请参考[Saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3) )，因此可以把开发好的jar包及其依赖包一起放在 apps目录，目录结构如下：
 
     saturn
         -bin
