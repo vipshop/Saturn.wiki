@@ -44,7 +44,9 @@ executor启动时会从环境变量VIP_SATURN_ZK_CONNECTION读取ZK连接字符�
     bin/saturn-executor.sh start -n saturn-it.vip.com -e executor_001 -env dev
 
 -n：本executor所属的域名，即namespace
+
 -e: 本executor的唯一ID
+
 -env: 运行模式，可取值为dev/product， dev模式下-Xmx为512m，product模式下-Xmx为2G
 
 ##2.4 部署shell作业##
