@@ -1,7 +1,9 @@
 As you know Saturn is originated from Dangdang's elastic job. But we enhance it according to our requirement and understandings. Here is the list to show their difference to help you how to make your decision between them. For the feature map, please refer to [Feature Map](https://github.com/vipshop/Saturn/wiki/Saturn-Feature-List-Map---Chinese-Version)
 
 ## 为什么我们需要修改Elastic Job
----
+
+***
+
 首先，我们使用Elastic Job的时间节点比较早，Elastic Job那时还在密集开发中。
 
 其次，是我们唯品会内部对于任务调度的需求和当当有不少差异的地方，如我们需要支持秒级调度，需要支持消息调度，需要本地类型作业等等，更重要的是我们需要兼容原有的的PHP的CRON TABLE模式的作业，这个正是当时Elastic Job不支持的地方。
@@ -13,7 +15,9 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 ## Saturn基于Elastic Job的主要改动点和增强点
 
 #### 管理控制台(Console)功能增强
----
+
+***
+
 
 控制台的功能变更和功能增强主要的指导思想是符合我们自己的运维管理思路为主。因为从运维管理的角度看，以往我们PHP的CRON TABLE的方式管理作业遇到了很多的问题和瓶颈例如：作业被分散在不同的机器上，没有一个很好的维度做统一的管理和监控，特别是PHP的作业容易发生僵死无运维无法知道等等。
 
@@ -49,7 +53,9 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 目前Saturn是重度使用Zookeeper，如果作业数量多的时候，一套zookeeper集群性能是无法满足。所以需要通过支持多套zookeeper集群分散作业以达到支持更多作业的目的
 
 #### 执行节点(Executor)功能增强
----
+
+***
+
 ##### 作业类型的支持
 为了支持多语言的异构体系，我们提供除java作业的基础上增加了shell作业的支持。主要可以支持类似PHP, Python等脚本作业
 - Java作业(通过实现Saturn的接口来完成业务的开发，作业和执行节点在同一个进程的不同ClassLoader)
@@ -66,11 +72,15 @@ As you know Saturn is originated from Dangdang's elastic job. But we enhance it 
 - 结果反馈 (作业的结果会定期上报到zookeeper，便于统计成功率等信息)
 
 #### 开发增强
----
+
+***
+
 通过不同的ClassLoader，框架和业务代码是完全隔离的，不会引起包冲突，同时也有利于框架的升级，而无需去重新编译业务代码。同时支持与tomcat等集成，框架以嵌入式的方式运行。并且提供相关的回调函数，协助业务开发处理超时前、超时后的处理。
 
 #### 容器化支持（*）
----
+
+***
+
 Saturn是通过与[Mesos](http://mesos.apache.org)+[Marathon](https://github.com/mesosphere/marathon)的[rest-api](https://mesosphere.github.io/marathon/docs/rest-api.html)集成，提供执行节点的伸缩性支持。对应的执行节点的容器是长周期运行的即如果不是伸缩，容器是不会在作业处理完成后被销毁的。这样的设计的目的是确保作业在启动成功后，会有固定的资源运行，而不会因为资源释放后再次启动因资源不足造成作业无法运行的问题。毕竟目前我们的场景有不少作业是核心业务的。
 
 - 网络无关性(支持VLAN, NAT等网络模式)
