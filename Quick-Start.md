@@ -17,7 +17,7 @@ PreRequirments:
 
 进一步阅读：
 
-* [Saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)
-* [Saturn Console部署](https://github.com/vipshop/Saturn/wiki/saturn部署文档之console)，部署真正的Saturn Console。
-* [Java Job开发指南](https://github.com/vipshop/Saturn/wiki/saturn%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95%E4%B9%8Bjava)，开发并在Console中添加一个真正的Java Job。
-* [Saturn Executor部署](https://github.com/vipshop/Saturn/wiki/Saturn部署文档之executor),，部署真正的Saturn Executor。
+* [Saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3), 了解Saturn架构。
+* [Saturn Console部署](https://github.com/vipshop/Saturn/wiki/saturn部署文档之console), 部署真正的Saturn Console。
+* [Java Job开发指南](https://github.com/vipshop/Saturn/wiki/saturn%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95%E4%B9%8Bjava),开发并在Console中添加一个真正的Java Job。
+* [Saturn Executor部署](https://github.com/vipshop/Saturn/wiki/Saturn部署文档之executor),部署真正的Saturn Executor。
