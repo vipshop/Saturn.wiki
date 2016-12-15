@@ -19,7 +19,7 @@ jdk >= 1.7
 
 !注意：
 1. Zookeeper的启动脚本默认不包含任何JVM参数，在生产环境中部署时需添加必要的内存与GC参数。
-2. 在开发测试环境只需启动一台ZK, 而在生产环境需要启动至少3台的ZK集群。
+1. 在开发测试环境只需启动一台ZK, 而在生产环境需要启动至少3台的ZK集群。
 
 ##2.3 下载console##
 从https://oss.sonatype.org/content/repositories/snapshots/com/vip/saturn/saturn-console 下载最新的saturn-console，
@@ -32,7 +32,7 @@ jdk >= 1.7
     [
         {
             "nameAndNamespace":"/name/namespace",
-            "zkAddressList":"ip:port,ip:port"
+            "zkAddressList":"ip:port,ip:port,..."
         }
     ]
 
