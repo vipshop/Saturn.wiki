@@ -8,7 +8,7 @@
 - 集群级别的Dashboard(Executor、Job等维度)
 - 与Marathon集成，支持Executor容器的伸缩控制、容器资源的无缝迁移
 - 多业务版本支持，支持业务灰度发布、灰度升级
-- 数据上包到console
+- 数据上报到console
 - 新增作业可以同时上传作业实现jar
 
 ...
