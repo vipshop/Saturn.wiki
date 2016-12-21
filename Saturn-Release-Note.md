@@ -1,4 +1,4 @@
-## Saturn 2.0.0 Release Note
+## v2.0.0
 Release time: 20161221
 
 ### New Features
