@@ -22,8 +22,9 @@ jdk >= 1.7
 1. 在开发测试环境只需启动一台ZK, 而在生产环境需要启动至少3台的ZK集群。
 
 ##2.3 下载console##
-从https://oss.sonatype.org/content/repositories/snapshots/com/vip/saturn/saturn-console 下载最新的saturn-console，
-得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
+从https://github.com/vipshop/Saturn/releases
+下载最新的saturn console，
+解压得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
 
 ##2.3 准备域配置json文件##
 域配置json文件用于定义saturn系统中的组织名，namespace，以及ZK的连接串，格式如下：
