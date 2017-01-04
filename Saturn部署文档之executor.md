@@ -13,7 +13,7 @@ jdk >= 1.7
 从http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 下载最新版的jdk，并安装。
 
 ##2.2 获取executor##
-从https://oss.sonatype.org/content/repositories/snapshots/com/vip/saturn/saturn-executor/ 下载最新的saturn-executor，
+从https://github.com/vipshop/Saturn/releases 下载最新的saturn-executor，
 得到saturn-executor-{version}-zip.zip，将之放到合适的目录，比如saturn-executor-{version}-zip.zip。
 将之解压，得到saturn-executor-{version}，目录结构如下：
 
