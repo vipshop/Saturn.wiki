@@ -2,14 +2,14 @@ Original saturn team members all come from VIP.COM's infrastructure department i
 This team is built not only with coders,but also other roles.
 
 They are:
-* TPM(Technical Product Manager): Duff Qiu (duffqiu@gmail.com)
-* Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)
-* Developer: Chembo Huang (chemboking@qq.com)
-* Developer: Xiaopeng He (hebelala@qq.com) 
-* Developer: Juanying Yang (531948963@qq.com)
+* TPM(Technical Product Manager): Duff Qiu (duffqiu@gmail.com)  (左二)
+* Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)   (左一)
+* Developer: Chembo Huang (chemboking@qq.com)                   (左三)
+* Developer: Xiaopeng He (hebelala@qq.com)                      (右三)
+* Developer: Juanying Yang (531948963@qq.com)                   (右一)
 * Docker Developer: Jamin Li (jaminlai@163.com)
 * Tester: Gilbert Guo (360578526@qq.com)
-* Tester: Ivy Li (lixiaojuan2009@gmail.com)
+* Tester: Ivy Li (lixiaojuan2009@gmail.com)                     (右二)
 
 ![Saturn Team](https://github.com/vipshop/Saturn/blob/doc/team/saturn-team.png)
 
