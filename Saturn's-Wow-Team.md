@@ -11,7 +11,7 @@ They are:
 * Tester: Gilbert Guo (360578526@qq.com)
 * Tester: Ivy Li (lixiaojuan2009@gmail.com)
 
-![Saturn Team](ff)
+![Saturn Team](https://github.com/vipshop/Saturn/blob/doc/team/saturn-team.png)
 
 Special consultant Architects:
 * Calvin Xiao (228013@qq.com)
