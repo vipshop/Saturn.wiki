@@ -2,7 +2,6 @@ Original saturn team members all come from VIP.COM's infrastructure department i
 This team is built not only with coders,but also other roles.
 
 They are:
-* TPM(Technical Product Manager): Duff Qiu (duffqiu@gmail.com)  (左二)
 * Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)   (左一)
 * Developer: Chembo Huang (chemboking@qq.com)                   (左三)
 * Developer: Xiaopeng He (hebelala@qq.com)                      (右三)
@@ -13,12 +12,13 @@ They are:
 
 ![Saturn Team](https://github.com/vipshop/Saturn/blob/doc/team/saturn-team.png)
 
-Special consultant Architects:
+Special consultant Architects from vip.com:
 * Calvin Xiao (228013@qq.com)
 * David Wang (wzhx1978@gmail.com)
 
 Committers outside vip.com
 - Liang Zhang (terrymanu@163.com) from DangDang
+- Duff Qiu (duffqiu@gmail.com)  from Huawei
 - \_\<Your Name\>\_
 
 We welcome other committers to join us to make Saturn better and better!
