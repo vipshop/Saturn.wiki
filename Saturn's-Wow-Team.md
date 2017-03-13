@@ -18,7 +18,7 @@ Special consultant Architects from vip.com:
 
 Committers outside vip.com
 - Liang Zhang (terrymanu@163.com) from DangDang
-- Duff Qiu (duffqiu@gmail.com)  from Huawei
+- Duff Qiu (duffqiu@gmail.com)  
 - \_\<Your Name\>\_
 
 We welcome other committers to join us to make Saturn better and better!
