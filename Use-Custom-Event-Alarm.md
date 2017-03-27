@@ -4,11 +4,11 @@ Now, The project _saturn-console_ has use it, The implements class is <code>Repo
 
 The interfaces:
 
-* `allShardingError(String namespace, String hostValue) ` 
+* `allShardingError` 
   > The NamespaceShardingService execute allSharding error
-* `dashboardContainerInstancesMismatch(String namespace, String taskId, int configInstances, int runningInstances)`  
+* `dashboardContainerInstancesMismatch`  
   > Dashboard refresh data, find the container instances is mismatch
-* `dashboardAbnormalJob(String namespace, String jobName, String shouldFiredTime) ` 
+* `dashboardAbnormalJob` 
   > Dashboard refresh data, find the abnormal job
-* `dashboardTimeout4AlarmJob(String namespace, String jobName, List<Integer> timeoutItems, int timeout4AlarmSeconds)`  
+* `dashboardTimeout4AlarmJob`  
   > Dashboard refresh data, find that the job is timeout
