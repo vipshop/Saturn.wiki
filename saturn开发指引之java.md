@@ -1,7 +1,7 @@
-#1. 开发前准备#
+# 1. 开发前准备 #
 请先阅读[saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3) 了解saturn工作原理
 
-#2. 添加maven依赖
+# 2. 添加maven依赖
 添加dependency
 
 ```
@@ -22,7 +22,7 @@
 </plugin>
 ```
 
-#2. 开发作业实现类#
+# 2. 开发作业实现类 #
 
 修改现在类或者增加一个新的类，继承自AbstractSaturnJavaJob ，实现 handleJavaJob方法及getObject方法。
 
@@ -45,7 +45,7 @@ handleJavaJob：作业调用主入口，当调度周期到达时，saturn会调�
 getObject：作业工厂方法，saturn在初始化时会调用这个方法来创建作业实现类的对象，通常用于预热。
 
 
-#3.在eclipse中调试作业#
+# 3.在eclipse中调试作业 #
 
 点工程右键 -> Run/Debug As -> Run Configuration 
 
@@ -59,7 +59,7 @@ getObject：作业工厂方法，saturn在初始化时会调用这个方法来�
 * VIP_SATURN_ZK_CONNECTION： ZK连接地址串
 
 
-##4 在console添加作业##
+## 4 在console添加作业 ##
 
 添加作业
 
@@ -80,11 +80,11 @@ getObject：作业工厂方法，saturn在初始化时会调用这个方法来�
 
 * 作业描述信息：作业描述
 
-##5 启动作业##
+## 5 启动作业 ##
 
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/userguide/enablejavajob.png" width="600">
 
-##6 部署作业##
+## 6 部署作业 ##
 运行以下命令打包
 
     mvn saturn:zip
