@@ -1,9 +1,9 @@
-#1. 开发前准备#
+# 1. 开发前准备 #
 请先阅读[saturn架构文档](https://github.com/vipshop/Saturn/wiki/Saturn%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3) 了解saturn工作原理。
 我们以一个最简单场景为例来介绍如何开发shell作业，场景如下：
 一个脚本，它的作用是接受两个参数，把两个参数拼接起来并且输出
 
-#2. 开发shell脚本
+# 2. 开发shell脚本
 
     #/bin/sh
 
@@ -14,7 +14,7 @@
 !注意：这里的脚本可以是任何可以在shell直接运行的脚本或者命令.
 
 
-#3. 在console添加作业
+# 3. 在console添加作业
 
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/devguide/addShellJob.png" height="400">
 
@@ -34,5 +34,5 @@ cron表达式：脚本执行的周期定义
 
 作业描述信息：作业描述
 
-#4 启动作业
+# 4 启动作业
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/userguide/enablejavajob.png" width="600">
