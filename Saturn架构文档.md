@@ -1,10 +1,10 @@
-#1 引言#
-##1.1 背景##
+# 1 引言 #
+## 1.1 背景 ##
   Saturn (定时任务调度系统)是唯品会自主研发的分布式的定时任务的调度平台，目标是取代传统的Linux Cron/Spring Batch Job/Quartz的方式，做到全域统一配置，统一监控，任务高可用以及分片。
   目前该平台己平稳运行1年，承载着唯品会核心系统的全部定时任务的调度，监控，配置，经受住了生产环境的各种考验。
   开源版本系唯品会生产使用的saturn核心，去除了唯品会的认证，监控，告警系统等依赖，可独立部署安装使用。
 
-##1.2 术语定义##
+## 1.2 术语定义 ##
 |   术语        |       解释 |
 | ------------------ |:-----------------:|
 |  作业(Job)和作业分片   |       作业(Job)是可以独立运行的脚本(shell作业)或者具备某项功能的函数实现(java、消息作业)。作业可并发执行在多个执行结点(Executor)上，作业分片定义了作业并发执行的数量以及执行编号。比如作业分片为2，则表示作业最多可以并发执行在2个执行结点上，执行编号为0和1。作业分片调度	作业分片调度指将作业分片指派给执行结点。比如A作业有5个分片（分片0，1，2，3，4），一共有两个执行结点E1和E2，将0，1，2指派给E1；3，4指派给E2。|
@@ -14,12 +14,12 @@
 |执行结点(Executor)	 |执行结点(Executor)是调用并执行作业的程序。它通过定时(quartz)驱动来触发调用事件，并最终调用作业的执行入口(shell脚本或者函数实现)。执行结点只会处理指派给它的作业分片。          |
 |控制台(Console) |	统一配置界面，可以使用控制台来查看作业状态，执行结点状态和执行日志，添加、删除作业，修改作业属性。|
 
-##1.3 运行环境##
+## 1.3 运行环境 ##
 * Linux(shell作业仅支持linux,java/msg作业支持linux和windows)
 * Java 1.7以上(不支持JDK1.6及更低版本)
 
-#2 总体设计#
-##2.1 需求说明##
+# 2 总体设计 #
+## 2.1 需求说明 ##
 |   编号       |       说明 |
 | ------------------ |:-----------------:|
 |1 |	 支持多种作业类型(Shell作业/Java作业)|
@@ -31,7 +31,7 @@
 |7 |	支持资源隔离和作业隔离|
 
 
-##2.2 总体设计说明##
+## 2.2 总体设计说明 ##
 Saturn的基本原理是将作业在逻辑上划分为若干个作业分片，通过作业分片调度器将作业分片指派给特定的执行结点。
 执行结点通过quartz触发执行作业的具体实现（以shell为例，则为shell脚本)，在执行的时候，会将分片序号和参数作为参数传入(见图1)。
 作业的实现逻辑需分析分片序号和分片参数，并以此为依据来调用具体的实现（比如一个批量处理数据库的作业，可以划分0号分片处理1-10号数据库，1号分片处理11-20号数据库）。
@@ -39,8 +39,8 @@ Saturn的基本原理是将作业在逻辑上划分为若干个作业分片，�
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/overall.png" width="600">
 
 图1 基本原理图
-##2.3 总体架构设计##
-###2.3.1 系统逻辑架构图###
+## 2.3 总体架构设计 ##
+### 2.3.1 系统逻辑架构图 ###
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/logic.png" width="500">
 
 图2 系统逻辑架构图
@@ -57,8 +57,8 @@ Saturn的”大脑“，其基本功能是将作业分片指派到执行结点�
 作业分片调度器为后台程序，单独部署；它是公共资源，所有域共用同一套作业分片调度器。
 接入作业后，会自动接受作业分片调度器的调度。
 
-#3 子系统设计#
-##3.1 子系统划分##
+# 3 子系统设计 #
+## 3.1 子系统划分 ##
 |序号子系统|名称 |功能描述|
 | ------------------ |:-----------------:|:-----------------:|
 |1|	saturn-core	|公共模块，定义公共类，方法及实现|
@@ -70,7 +70,7 @@ Saturn的”大脑“，其基本功能是将作业分片指派到执行结点�
 |7	|saturn-plugin	|saturn maven插件|
 |8|	saturn-it	|saturn 集成测试|
 
-## 3.2 Saturn 执行结点##
+## 3.2 Saturn 执行结点 ##
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/executor.png" height="500">
 
 图3 执行结点实现逻辑
@@ -91,7 +91,7 @@ Job Runner取出分片序列，解析分片参数（分片参数可通过控制�
 Job Runner启动作业之后，如果作业配置了超时时间，则需进行超时检测，一旦检测到超时，需要做超时处理（作业中止，状态上报）。
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/trigger.png" height="450">
 
-## 3.3 Saturn 作业分片调度器##
+## 3.3 Saturn 作业分片调度器 ##
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/scheduler.png" height="450">
 
 图4 Saturn作业分片调度器实现逻辑
@@ -111,11 +111,11 @@ Saturn作业分片调度器处理以下4类事件：结点上线，结点下线�
 ## 结果下发
 将重新加载指令写入到域下全部作业的指定的ZK结点。
 
-# 4 功能设计#
-## 4.1 作业分片调度算法设计##
+# 4 功能设计 #
+## 4.1 作业分片调度算法设计 ##
 作业分片调度算法参见《[Saturn作业调度算法](https://github.com/vipshop/Saturn/wiki/Saturn%E4%BD%9C%E4%B8%9A%E8%B0%83%E5%BA%A6%E7%AE%97%E6%B3%95)》
 
-##4.2 需求设计##
+## 4.2 需求设计 ##
 ## 多种作业类型(Java作业/Shell作业)
 Saturn executor使用java语言开发，Java作业天然支持，接入作业只需实现特定的作业执行方法即可接受调度；
 对于Shell作业，使用apache common exec调用Shell执行脚本，并获取输出流，使用timeout系统命令在超时后将脚本进程退出。
@@ -145,7 +145,7 @@ Saturn通过作业分片调度器和作业分片调度算法在资源改变时�
 ## 统一配置
 Saturn通过统一的控制台进行全部域及全部作业的配置，执行情况监控，结点监控等。
 
-## 4.3 关键流程##
+## 4.3 关键流程 ##
 执行结点上线流程
 
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/online.png" width="650">
@@ -171,5 +171,5 @@ Saturn通过统一的控制台进行全部域及全部作业的配置，执行�
 | 失败转移 | 执行结点监听/a.vip.vip.com/$Jobs/job_01/execution/0/running结点，当事件为REMOVE，表示有分片执行中止，而且尚未完成执行，需要进行失败转移；需要失败转移的分片会在/a.vip.vip.com/$Jobs/job_01/leader/failover/items/下面建一个子结点；当作业完成本次执行后，从/a.vip.vip.com/$Jobs/job_01/leader/failover/items/下面摘取（获取并删除）一个结点并立刻执行。|
 |  分片加载 | 执行结点从/a.vip.vip.com/$Jobs/job_01(这里为jobName)/leader/sharding/necessary结点读取重新加载指令，如果大于0，则重新加载分片；作业的全部执行结点会选举出一个leader，并由leader进行分片重载，过程如下：从/a.vip.vip.com/$SaturnExecutors/sharding/content结点读取最新的分片信息，找出属于本作业的各个执行结点分片信息，并写入/a.vip.vip.com/$Jobs/job_01/servers/executor_001(执行结点名称)/sharding结点 |
 
-## 4.4 作业状态##
+## 4.4 作业状态 ##
 <img src="https://raw.githubusercontent.com/vipshop/Saturn/doc/architect/status.png" width="550">
