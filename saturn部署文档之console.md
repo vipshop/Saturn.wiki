@@ -1,4 +1,4 @@
-#1. 部署前准备#
+# 1. 部署前准备 #
 
 硬件准备：
 
@@ -10,23 +10,23 @@ zookeeper >= 3.4.6
 
 jdk >= 1.7
 
-#2. 开始部署#
-##2.1 安装jdk##
+# 2. 开始部署 #
+## 2.1 安装jdk ##
 从http://www.oracle.com/technetwork/java/javase/downloads/index.html 下载最新版的jdk，并安装。
 
-##2.2 安装zookeeper
+## 2.2 安装zookeeper
 从http://zookeeper.apache.org/releases.html#download 下载3.4.6版本的zookeeper并安装。
 
-!注意：
+**注意：**
 1. Zookeeper的启动脚本默认不包含任何JVM参数，在生产环境中部署时需添加必要的内存与GC参数。
 1. 在开发测试环境只需启动一台ZK, 而在生产环境需要启动至少3台的ZK集群。
 
-##2.3 下载console##
+## 2.3 下载console ##
 从https://github.com/vipshop/Saturn/releases
 下载最新的saturn console，
 解压得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
 
-##2.3 准备域配置json文件##
+## 2.3 准备域配置json文件 ##
 域配置json文件用于定义saturn系统中的组织名，namespace，以及ZK的连接串，格式如下：
 
 
@@ -53,11 +53,11 @@ zkAddressList: zk连接字符串, 以逗号分隔，指向ZK集群中所有服�
 
 我们把它保存在某个路径，比如/apps/saturn/config/regcenter.json
 
-##2.4 配置环境变量，指向刚刚创建的json文件##
+## 2.4 配置环境变量，指向刚刚创建的json文件 ##
 
     export REG_CENTER_JSON_PATH=/apps/saturn/config/regcenter.json
 
-##2.5 启动saturn console##
+## 2.5 启动saturn console ##
     可通过参数SATURN_CONSOLE_LOG指定日志路径
     cd /apps/saturn-console
     
