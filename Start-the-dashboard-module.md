@@ -112,6 +112,8 @@
 ) ENGINE = InnoDB AUTO_INCREMENT = 1 DEFAULT CHARSET = utf8 COMMENT = '系统配置表';`
 
 
+
+
 ### Then config the java prop or env before Saturn Console startup:
 
 ***
