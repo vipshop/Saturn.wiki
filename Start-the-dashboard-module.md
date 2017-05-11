@@ -1,5 +1,8 @@
 ### Execute the DDL on your MySQL as below：
 
+***
+
+
 `CREATE TABLE `job_config` (
   `id` bigint(11) unsigned NOT NULL AUTO_INCREMENT COMMENT '作业ID主键', 
   `job_name` varchar(255) NOT NULL COMMENT '作业名称', 
@@ -110,6 +113,9 @@
 
 
 ### Then config the java prop or env before Saturn Console startup:
+
+***
+
 * SATURN_CONSOLE_DB_URL: such as jdbc:mysql://a.b.c.d/saturn-console
 * SATURN_CONSOLE_DB_USERNAME: the db username
 * SATURN_CONSOLE_DB_PASSWORD: the db password
