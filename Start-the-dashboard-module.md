@@ -118,7 +118,7 @@
 
 ***
 
-* SATURN_CONSOLE_DB_URL: such as jdbc:mysql://a.b.c.d/saturn-console
+* SATURN_CONSOLE_DB_URL: such as jdbc:mysql://a.b.c.d:3306/saturn_console
 * SATURN_CONSOLE_DB_USERNAME: the db username
 * SATURN_CONSOLE_DB_PASSWORD: the db password
 
