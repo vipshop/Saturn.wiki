@@ -12,3 +12,5 @@ The interfaces:
   > Dashboard refresh data, find the abnormal job
 * `dashboardTimeout4AlarmJob`  
   > Dashboard refresh data, find that the job is timeout
+* `raise`
+  > Raise customized alarm by job.
