@@ -49,7 +49,7 @@ getObject：作业工厂方法，saturn在初始化时会调用这个方法来�
 ## 2.1 作业告警 
 AbstractSaturnJavaJob提供了raiseAlarm()方法，允许作业主动上报告警到Saturn。
 
-注意，告警逻辑需要用户自行实现。详情看[这里](https://github.com/vipshop/Saturn/wiki/Use-Custom-Event-Alarm)
+注意，告警逻辑需要用户自行实现ReportAlarmService.raise()方法。详情查看[这里](https://github.com/vipshop/Saturn/wiki/Use-Custom-Event-Alarm)
 
 下面是例子：
 
