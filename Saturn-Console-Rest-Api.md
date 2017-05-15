@@ -6,13 +6,13 @@
 
 1.3 参数说明：
 
-URL：
+URL参数：
 
 | 参数名 | 类型 | 是否可选 | 描述 |
 |:-----:|:----:|:--------:|:----:|
 | namespace | String | 必填 | 域名 |
 
-Body：
+Body参数：
 
 | 参数名 | 类型 | 是否可选 | 描述 |
 |:-----:|:----:|:--------:|:----:|
@@ -276,3 +276,78 @@ Body：
 5.5.4 状态码500，失败，返回内容为JSON字符串，内容demo如下：
 
 `{"message":"The namespace of parameter is required"}`
+
+## 6 作业告警
+
+* 注意：实际的发送告警逻辑需要自行实现（需要修改ReportAlarmService.raise()方法）。
+
+6.1 请求地址：/rest/v1/{namespace}/alarms/raise
+
+6.2 请求方式：POST
+
+6.3 参数说明：
+
+URL参数:
+
+| 参数名 | 类型 | 是否可选 | 描述 |
+|:-----:|:----:|:--------:|:----:|
+| namespace | String | 必填 | 域名 |
+
+Body参数:
+
+| 参数名 | 类型 | 是否可选 | 描述 |
+|:-----:|:----:|:--------:|:----:|
+| jobName | String | 必填 | 作业名 |
+| shardItem | Integer || 分片名（如果不填，默认为0）|
+| level | String | 必填 | 目前支持：严重告警（CRITICAL）、主要告警（MAJOR）、次要告警（MINOR）、警告告警（WARNING）、清除（CLEAR）|
+| name | String | 必填 | alarm的名字。例如网络中断、osp某种异常等，使用点分隔的字符串。|
+| title | String | 必填 | alarm的简要描述。如果没有特殊需求，可以使用和name相同的字符串。|
+| message | String || alarm 详细描述 |
+| additionalInfo | JSONObject | | 定制参数，以一个Map存储。|
+             
+示例：
+```
+{
+    "jobName": "jobA"，
+    "shardItem": 0,
+    "level":"CRITICAL",
+    "name": "PMS.JOB.EXCEPTION",
+    "title":"PMS.JOB.EXCEPTION",
+    "message":"this is a msg.",
+    "additionalInfo": {
+        "key1":"value1"
+    }
+}
+```
+
+6.4 返回header（只有失败的情况才有）：application/json;charset=UTF-8
+
+6.5 返回结果：
+
+6.5.1 状态码201，成功。创建成功。
+
+6.5.2 状态码400，失败。参数有误，情况包括
+
+6.5.2.1  参数必填没有填
+
+```
+{"message":"Invalid request. Missing parameter: {parameter}"}
+```
+
+6.5.2.2 参数类型有误
+
+```
+{"message":"Invalid request. Parameter: {parameter} is malformed"}
+```
+
+6.5.4 状态码404，失败。Namespace/job/shard不存在。
+
+```
+{"message":"The namespace does not exists"}
+```
+
+6.5.5 状态码500，失败。内部错误。
+
+```
+{"message":"Internal server error"}
+```
