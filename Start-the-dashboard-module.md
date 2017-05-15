@@ -1,10 +1,10 @@
-### Execute the DDL on your MySQL as below：
+### 1. Execute the DDL on your MySQL as below：
 
 https://raw.githubusercontent.com/vipshop/Saturn/doc/sql/saturn-console.sql
 
 
 
-### Then config the java prop or env before Saturn Console startup:
+### 2. Then config the java prop or env before Saturn Console startup:
 
 
 * SATURN_CONSOLE_DB_URL: such as jdbc:mysql://a.b.c.d:3306/saturn_console
