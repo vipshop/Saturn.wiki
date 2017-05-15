@@ -26,6 +26,7 @@
 
 修改现在类或者增加一个新的类，继承自AbstractSaturnJavaJob ，实现 handleJavaJob方法及getObject方法。
 
+```java
     public class DemoJob extends AbstractSaturnJavaJob {
 
         	@Override
@@ -39,10 +40,32 @@
 		            return new DemoJob();
         	}
     }
+```
 
 handleJavaJob：作业调用主入口，当调度周期到达时，saturn会调用该方法。传入参数如下：jobName作业名, shardItem分片编号（从0开始），分片参数（在console配置的分片参数)，context(调用上下文)。
 
 getObject：作业工厂方法，saturn在初始化时会调用这个方法来创建作业实现类的对象，通常用于预热。
+
+## 2.1 作业告警 
+AbstractSaturnJavaJob提供了raiseAlarm()方法，允许作业主动上报告警到Saturn。
+
+注意，告警逻辑需要用户自行实现。详情看[这里](https://github.com/vipshop/Saturn/wiki/Use-Custom-Event-Alarm)
+
+下面是例子：
+
+```java
+        // build alarm info
+        AlarmInfo.AlarmInfoBuilder alarmInfoBuilder = new AlarmInfo.AlarmInfoBuilder();
+        AlarmInfo alarmInfo = alarmInfoBuilder.level("CRITICAL").name("TEST.ALARM").title("TEST.TITLE").message("this is a msg.").customField("key1", "value1").build();
+
+        try {
+            raiseAlarm(jobName, shardItem, alarmInfo);
+        } catch (SaturnJobException e) {
+            // handle exception here.
+        }
+
+```
+
 
 
 # 3.在eclipse中调试作业 #
