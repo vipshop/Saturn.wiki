@@ -298,6 +298,7 @@ Body参数:
 | 参数名 | 类型 | 是否可选 | 描述 |
 |:-----:|:----:|:--------:|:----:|
 | jobName | String | 必填 | 作业名 |
+| executorName | String |必填| executor名|
 | shardItem | Integer || 分片名（如果不填，默认为0）|
 | level | String | 必填 | 目前支持：严重告警（CRITICAL）、主要告警（MAJOR）、次要告警（MINOR）、警告告警（WARNING）、清除（CLEAR）|
 | name | String | 必填 | alarm的名字。例如网络中断、osp某种异常等，使用点分隔的字符串。|
@@ -308,7 +309,8 @@ Body参数:
 示例：
 ```
 {
-    "jobName": "jobA"，
+    "jobName": "jobA",
+    "executorName": "executorName",    
     "shardItem": 0,
     "level":"CRITICAL",
     "name": "PMS.JOB.EXCEPTION",
