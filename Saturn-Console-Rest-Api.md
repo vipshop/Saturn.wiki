@@ -71,9 +71,9 @@ Body参数：
 
 1.5 返回结果：
 
-1.5.1 状态码201，成功。创建成功。
+1.5.1 状态码201，创建成功。
 
-1.5.2 状态码400，失败。参数有误，情况包括
+1.5.2 状态码400，参数有误。情况包括
 
 1.5.2.1 参数必填没有填
 
@@ -149,15 +149,15 @@ Body参数：
         }
 }
 ```
-2.5.2 状态码400，失败。参数错误，必填参数没有填。
+2.5.2 状态码400，参数错误，必填参数没有填。
 
 `{"message":"Invalid request. Missing parameter: {parameter}"}`
 
-2.5.3 状态码404，失败。Namespace不存在。
+2.5.3 状态码404，Namespace不存在。
 
 `{"message":"The namespace/jobName does not exists"}`
 
-2.5.4 状态码500，失败。内部错误。
+2.5.4 状态码500，内部错误。
 
 `{"message":"Internal server error"}`
 
@@ -179,6 +179,7 @@ Body参数：
 3.5 返回结果：
 
 3.5.1 状态码200，返回内容为JSON字符串，内容demo如下：
+
 ```
 [
     {
@@ -218,7 +219,7 @@ Body参数：
 ]
 ```
 
-3.5.2 状态码500，返回内容为JSON字符串，内容demo如下：
+3.5.2 状态码500，内部错误：
 
 `{"message":"The namespace of parameter is required"}`
 
@@ -239,15 +240,15 @@ Body参数：
 
 4.5 返回结果：
 
-4.5.1 状态码200，成功。原先处于禁用状态，启用成功。
+4.5.1 状态码200，启用成功。
 
-4.5.2 状态码201，成功。原先已经处于启用状态。
+4.5.2 状态码201，原先已经处于启用状态。
 
-4.5.3 状态码403，失败。连续两次更新时间不得小于3秒。返回内容JSON字符串，内容如下：
+4.5.3 状态码403，连续两次更新时间不得小于3秒。返回内容JSON字符串，内容如下：
 
 `{"message":"The update interval time cannot less than 3 seconds"}`
 
-4.5.4 状态码500，失败，返回内容为JSON字符串，内容demo如下：
+4.5.4 状态码500，内部错误，返回内容为JSON字符串，内容demo如下：
 
 `{"message":"The namespace of parameter is required"}`
 
@@ -267,15 +268,15 @@ Body参数：
 
 5.5 返回结果：
 
-5.5.1 状态码200，成功。原先处于启用状态，禁用成功。
+5.5.1 状态码200，禁用成功。
 
-5.5.2 状态码201，成功。原先已经处于禁用状态。
+5.5.2 状态码201，原先已经处于禁用状态。
 
-5.5.3 状态码403，失败。连续两次更新时间不得小于3秒。返回内容JSON字符串，内容如下：
+5.5.3 状态码403，连续两次更新时间不得小于3秒。返回内容JSON字符串，内容如下：
 
 `{"message":"The update interval time cannot less than 3 seconds"}`
 
-5.5.4 状态码500，失败，返回内容为JSON字符串，内容demo如下：
+5.5.4 状态码500，内部错误，返回内容为JSON字符串，内容demo如下：
 
 `{"message":"The namespace of parameter is required"}`
 
@@ -328,9 +329,9 @@ Body参数:
 
 6.5 返回结果：
 
-6.5.1 状态码201，成功。创建成功。
+6.5.1 状态码201，发送告警成功。
 
-6.5.2 状态码400，失败。参数有误，情况包括
+6.5.2 状态码400，参数有误，情况包括
 
 6.5.2.1  参数必填没有填
 
@@ -338,19 +339,19 @@ Body参数:
 {"message":"Invalid request. Missing parameter: {parameter}"}
 ```
 
-6.5.2.2 参数类型有误
+6.5.2.2 参数类型或格式有误
 
 ```
 {"message":"Invalid request. Parameter: {parameter} is malformed"}
 ```
 
-6.5.4 状态码404，失败。Namespace/job/shard不存在。
+6.5.4 状态码404，namespace/job/shard不存在。
 
 ```
 {"message":"The namespace does not exists"}
 ```
 
-6.5.5 状态码500，失败。内部错误。
+6.5.5 状态码500，内部错误。
 
 ```
 {"message":"Internal server error"}
