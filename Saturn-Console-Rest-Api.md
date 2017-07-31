@@ -344,6 +344,11 @@ Body参数:
 ```
 {"message":"Invalid request. Parameter: {parameter} is malformed"}
 ```
+6.5.2.3 超过配置的域下最大作业数
+
+```
+{"message": "Invalid request. The current number of job reach the maximum limit[100]"}
+```
 
 6.5.4 状态码404，namespace/job/shard不存在。
 
