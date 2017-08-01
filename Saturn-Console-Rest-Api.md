@@ -361,3 +361,53 @@ Body参数:
 ```
 {"message":"Internal server error"}
 ```
+## 7 删除作业
+
+7.1 请求地址：/rest/v1/{namespace}/jobs/{jobName}
+
+7.2 请求方式：DELETE
+
+7.3 参数说明：
+
+URL参数:
+
+| 参数名 | 类型 | 是否可选 | 描述 |
+|:-----:|:----:|:--------:|:----:|
+| namespace | String | 必填 | 域名 |
+| jobName | String | 必填 | 作业名 |
+
+Body参数:无
+7.4 返回header（只有失败的情况才有）：application/json;charset=UTF-8
+
+7.5 返回结果：
+
+7.5.1 状态码204，成功。
+
+7.5.2 状态码400，参数有误，情况包括
+
+7.5.2.1  作业状态不是Stopped
+
+```
+{"message":"job' status is not {STOPPED}"}
+```
+
+7.5.2.2 创建后2分钟内删除
+
+```
+{"message":"Job cannot be deleted until 120 seconds after job creation"}
+```
+
+6.5.4 状态码404，Namespace或Job不存在。
+
+```
+{"message": "The job {JavaJob} does not exists."}
+```
+```
+{"message": "The namespace {mydomain2} does not exists."}
+```
+
+6.5.5 状态码500，内部错误。
+
+```
+{"message":"Internal server error"}
+```
