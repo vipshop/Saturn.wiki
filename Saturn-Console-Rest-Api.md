@@ -397,7 +397,7 @@ Body参数:无
 {"message":"Job cannot be deleted until 120 seconds after job creation"}
 ```
 
-6.5.4 状态码404，Namespace或Job不存在。
+7.5.3 状态码404，Namespace或Job不存在。
 
 ```
 {"message": "The job {JavaJob} does not exists."}
@@ -406,8 +406,59 @@ Body参数:无
 {"message": "The namespace {mydomain2} does not exists."}
 ```
 
-6.5.5 状态码500，内部错误。
+7.5.4 状态码500，内部错误。
 
 ```
 {"message":"Internal server error"}
+```
+
+## 8 立即执行作业
+
+8.1 请求地址：/rest/v1/{namespace}/jobs/{jobName}/run
+
+8.2 请求方式：POST
+
+8.3 参数说明：
+
+URL参数:
+
+| 参数名 | 类型 | 是否可选 | 描述 |
+|:-----:|:----:|:--------:|:----:|
+| namespace | String | 必填 | 域名 |
+| jobName | String | 必填 | 作业名 |
+
+Body参数:无
+8.4 返回header（只有失败的情况才有）：application/json;charset=UTF-8
+
+8.5 返回结果：
+
+8.5.1 状态码204，成功。
+
+8.5.2 状态码400，参数有误，情况包括
+
+8.5.2.1  作业状态不是ready
+
+```
+{"message": "job's status is not {READY}"}
+```
+
+8.5.2.2 没有executor
+
+```
+{"message": "no executor found for this job"}
+```
+
+8.5.3 状态码404，Namespace或Job不存在。
+
+```
+{"message": "The job {JavaJob} does not exists."}
+```
+```
+{"message": "The namespace {mydomain2} does not exists."}
+```
+
+8.5.4 状态码500，内部错误。
+
+```
+{"message":"The namespace of parameter is required"}
 ```
