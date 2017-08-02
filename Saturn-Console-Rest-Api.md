@@ -462,3 +462,61 @@ Body参数:无
 ```
 {"message":"The namespace of parameter is required"}
 ```
+## 9 立即终止作业
+
+9.1 请求地址：/rest/v1/{namespace}/jobs/{jobName}/stop
+9.2 请求方式：POST
+
+9.3 参数说明：
+
+URL参数:
+
+| 参数名 | 类型 | 是否可选 | 描述 |
+|:-----:|:----:|:--------:|:----:|
+| namespace | String | 必填 | 域名 |
+| jobName | String | 必填 | 作业名 |
+
+Body参数:无
+9.4 返回header（只有失败的情况才有）：application/json;charset=UTF-8
+
+9.5 返回结果：
+
+9.5.1 状态码204，成功。
+
+9.5.2 状态码400，参数有误，情况包括
+
+9.5.2.1  作业状态不是stopping （executor处于RUNNING，同时作业被disable）
+```
+{"message": "job's status is not {STOPPING}"}
+```
+9.5.2.2 作业状态不是enable
+
+```
+{"message": "job cannot be stopped while it is enable"}
+```
+
+9.5.2.3 没有executor
+
+```
+{"message": "no executor found for this job"}
+```
+9.5.2.4 作业状态是Ready
+```
+{"message": "job cannot be stopped while its status is READY or RUNNING"}
+```
+
+9.5.3 状态码404，Namespace或Job不存在。
+
+```
+{"message": "The job {JavaJob} does not exists."}
+```
+```
+{"message": "The namespace {mydomain2} does not exists."}
+```
+
+9.5.4 状态码500，内部错误。
+
+```
+{"message":"The namespace of parameter is required"}
+```
+
