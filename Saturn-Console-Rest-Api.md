@@ -353,7 +353,8 @@ Body参数:
 6.5.4 状态码404，namespace/job/shard不存在。
 
 ```
-{"message":"The namespace does not exists"}
+{"message":"The namespace {parameter} does not exists"}
+{"message": "The job {parameter} does not exists."}
 ```
 
 6.5.5 状态码500，内部错误。
