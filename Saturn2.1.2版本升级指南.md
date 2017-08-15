@@ -36,9 +36,9 @@ Executor
 ### 3.1.3初始化Zk集群信息
 根据当前的ZK集群，初始化ZK集群信息，参考以下的sql，插入ZK集群信息。有多少个ZK集群，就需要插入对应的数据。
 
-`
-insert into zk_cluster_info (zk_cluster_key, alias, connect_string) values('/saturn','zk导航树','localhost:2181')
-` 
+ 
+        insert into zk_cluster_info (zk_cluster_key, alias, connect_string) values('/saturn','zk导航树','localhost:2181')
+
 
 注意：以上sql中的values是样例，请根据实际数据进行更改。
 
