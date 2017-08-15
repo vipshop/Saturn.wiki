@@ -89,5 +89,14 @@ VIP_SATURN_ZK_CONNECTION
 
 VIP_SATURN_CONSOLE_URI（指向Saturn Console的访问url）
 
+**可选**
+
+以下的环境变量为可选的配置
+
+VIP_SATURN_ZK_CLIENT_SESSION_TIMEOUT（zk会话超时时间） <br/>
+VIP_SATURN_ZK_CLIENT_CONNECTION_TIMEOUT（zk连接超时时间） <br/>
+
+
+
 
 
