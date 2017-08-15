@@ -31,7 +31,7 @@ Executor
 
 安装mysql5.0及以上版本，并创建数据库，编码格式为UTF-8。
 
-创建数据库表，表结构的定义在db/mysql/saturn_console.sql文件中。
+创建数据库表，表结构的定义在https://raw.githubusercontent.com/vipshop/Saturn/doc/sql/saturn-console.sql文件中。
 
 ### 3.1.3初始化Zk集群信息
 根据当前的ZK集群，初始化ZK集群信息，参考以下的sql，插入ZK集群信息。有多少个ZK集群，就需要插入对应的数据。
@@ -58,9 +58,9 @@ VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群
 
 以下的跟数据库相关的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的，因此必须设置以下的环境变量
 
-SATURN_CONSOLE_DB_URL<br/>
-SATURN_CONSOLE_DB_USERNAME<br/>
-SATURN_CONSOLE_DB_PASSWORD<br/>
+SATURN_CONSOLE_DB_URL (例如 jdbc:mysql://a.b.c.d:3306/saturn_console)
+SATURN_CONSOLE_DB_USERNAME (数据库用户)
+SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 
 ### 3.1.5 启动Console
 启动Console
