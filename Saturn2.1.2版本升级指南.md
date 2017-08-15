@@ -22,9 +22,8 @@ ZK client connection/session timeout可通过环境变量配置。
 ## 3.1 Console升级步骤
 
 ### 3.1.1获取并安装Console的2.1.2版本发布包
-从https://github.com/vipshop/Saturn/releases下载最新的saturn console。
+从https://github.com/vipshop/Saturn/releases下载saturn console 2.1.2版本。
 
-具体的安装指南请参考 [Saturn Console安装指南](https://github.com/vipshop/Saturn/wiki/saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bconsole)
 
 ### 3.1.2安装mysql，并创建Saturn数据库表
 
@@ -55,7 +54,7 @@ VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群
 
 **变化**
 
-以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的
+以下的跟数据库相关的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的，因此必须设置以下的环境变量
 
 SATURN_CONSOLE_DB_URL<br/>
 SATURN_CONSOLE_DB_USERNAME<br/>
@@ -75,9 +74,8 @@ SATURN_CONSOLE_DB_PASSWORD<br/>
 
 ## 3.2 Executor升级步骤
 ### 3.2.1获取并安装Executor的2.1.2版本发布包
-从https://github.com/vipshop/Saturn/releases下载最新的saturn executor。
+从https://github.com/vipshop/Saturn/releases下载Saturn Executor 2.1.2版本。
 
-具体的安装指南请参考 [Saturn Executor安装指南](https://github.com/vipshop/Saturn/wiki/Saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bexecutor)
 
 ### 3.2.2配置环境变量
 
