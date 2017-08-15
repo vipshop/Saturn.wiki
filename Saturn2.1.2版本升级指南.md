@@ -10,6 +10,7 @@ Console
 * 增加了作业配置历史版本恢复功能。
 * 将注册中心的通过数据库表进行管理。
 * 将多个ZK集群的域合并到左边的导航树中。
+* 限制Console只能对特定的zk集群进行Sharding管理和Dashboard的统计。
 
 Executor
 ZK client connection/session timeout可通过环境变量配置。
@@ -43,12 +44,16 @@ ZK client connection/session timeout可通过环境变量配置。
 Saturn Console2.1.2版本的环境变量变化如下：
 
 **去除**
+
 REG_CENTER_JSON_PATH
 
 **增加**
 
+VIP_SATURN_CONSOLE_CLUSTER（每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.5节）
+
 **变化**
-以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定
+
+以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的
 
 SATURN_CONSOLE_DB_URL
 SATURN_CONSOLE_DB_USERNAME
