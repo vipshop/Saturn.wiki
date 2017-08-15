@@ -49,15 +49,28 @@ REG_CENTER_JSON_PATH
 
 **增加**
 
-VIP_SATURN_CONSOLE_CLUSTER（每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.5节）
+VIP_SATURN_CONSOLE_CLUSTER（每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.7节）
 
 **变化**
 
 以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的
 
-SATURN_CONSOLE_DB_URL
-SATURN_CONSOLE_DB_USERNAME
-SATURN_CONSOLE_DB_PASSWORD
+SATURN_CONSOLE_DB_URL<br/>
+SATURN_CONSOLE_DB_USERNAME<br/>
+SATURN_CONSOLE_DB_PASSWORD<br/>
+
+### 3.1.5 启动Console
+启动Console
+### 3.1.6 旧数据迁移
+由于2.1.2版本通过数据库表存放域名和作业配置，因此，需要将当前运行的ZK数据复制到数据库表中。（如果不需要旧数据迁移，可忽略此步骤）
+
+(1).复制域信息
+ 进入控制台->注册中心信息->域与集群管理菜单，点击“初始化映射表”，操作完成后即可将ZK的所有域名复制到数据库表中。
+(2).复制作业配置信息
+通过url进入/export_job_config_page页面，点击“复制全量配置”，操作完成后即可将ZK的所有作业配置信息复制到数据库表中。
+### 3.1.7 配置Console能进行sharding和Dashboard计算的映射关系
+通过url进入/system_config页面，参考里面的配置字段说明，配置CONSOLE_ZK_CLUSTER_MAPPING参数。
+
 
 
 
