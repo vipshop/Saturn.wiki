@@ -21,7 +21,7 @@ ZK client connection/session timeout可通过环境变量配置。
 # 3. 升级步骤
 ## 3.1 Console升级步骤
 
-### 3.1.1获取并安装2.1.2的Console发布包
+### 3.1.1获取并安装Console的2.1.2版本发布包
 从https://github.com/vipshop/Saturn/releases下载最新的saturn console。
 
 具体的安装指南请参考 [Saturn Console安装指南](https://github.com/vipshop/Saturn/wiki/saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bconsole)
@@ -71,8 +71,9 @@ SATURN_CONSOLE_DB_PASSWORD<br/>
 ### 3.1.7 配置Console能进行sharding和Dashboard计算的映射关系
 通过url进入/system_config页面，参考里面的配置字段说明，配置CONSOLE_ZK_CLUSTER_MAPPING参数。
 
-
-
-
 ## 3.2 Executor升级步骤
+### 3.2.1获取并安装Executor的2.1.2版本发布包
+从https://github.com/vipshop/Saturn/releases下载最新的saturn executor。
+
+具体的安装指南请参考 [Saturn Executor安装指南](https://github.com/vipshop/Saturn/wiki/Saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bexecutor)
 
