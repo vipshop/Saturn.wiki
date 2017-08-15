@@ -13,7 +13,8 @@ Console
 * 限制Console只能对特定的zk集群进行Sharding管理和Dashboard的统计。
 
 Executor
-ZK client connection/session timeout可通过环境变量配置。
+* ZK client connection/session timeout可通过环境变量配置
+* ZK集群自动发现
 
 # 2. 适用范围
 由于新版本做了改进和功能修改，因此，一些配置需要变化。另外，对于已有的运行数据，需要做一定的复制迁移。
