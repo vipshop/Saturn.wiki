@@ -59,7 +59,9 @@ VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群
 以下的跟数据库相关的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定的，因此必须设置以下的环境变量
 
 SATURN_CONSOLE_DB_URL (例如 jdbc:mysql://a.b.c.d:3306/saturn_console)
+
 SATURN_CONSOLE_DB_USERNAME (数据库用户)
+
 SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 
 ### 3.1.5 启动Console
