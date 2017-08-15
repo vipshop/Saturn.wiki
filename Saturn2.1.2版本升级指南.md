@@ -2,7 +2,7 @@
 Saturn 2.1.2版本提供了高可用性的改进，增加了很多功能，同时包含了过去诸多版本的bug fixing。
 
 ## 1.1高可用改进
-Saturn 2.1.2版本在高可用方面做了很大的改进。假如ZK集群crash，运维人员可以通过Saturn console界面进行切换：将crash的ZK集群所管治的所有域切换到新的ZK集群中去。切换后，executor无须重启即可自动发现新的ZK集群，并且恢复工作。
+Saturn 2.1.2版本在高可用方面做了很大的改进。假如ZK集群crash，可以通过Saturn console界面进行切换：将crash的ZK集群所管治的所有域切换到新的ZK集群中去。切换后，executor无须重启即可自动发现新的ZK集群，并且恢复工作。
 
 ## 1.2新功能
 Console
