@@ -35,7 +35,9 @@ ZK client connection/session timeout可通过环境变量配置。
 ### 3.1.3初始化Zk集群信息
 根据当前的ZK集群，初始化ZK集群信息，参考以下的sql，插入ZK集群信息。有多少个ZK集群，就需要插入对应的数据。
 
-> insert into zk_cluster_info (zk_cluster_key, alias, connect_string) values('/saturn','zk导航树','localhost:2181')
+`
+insert into zk_cluster_info (zk_cluster_key, alias, connect_string) values('/saturn','zk导航树','localhost:2181')
+` 
 
 注意：以上sql中的values是样例，请根据实际数据进行更改。
 
@@ -76,4 +78,15 @@ SATURN_CONSOLE_DB_PASSWORD<br/>
 从https://github.com/vipshop/Saturn/releases下载最新的saturn executor。
 
 具体的安装指南请参考 [Saturn Executor安装指南](https://github.com/vipshop/Saturn/wiki/Saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bexecutor)
+
+### 3.2.2配置环境变量
+
+**去除**
+
+VIP_SATURN_ZK_CONNECTION
+
+**增加**
+VIP_SATURN_CONSOLE_URI（指向Saturn Console的访问url）
+
+
 
