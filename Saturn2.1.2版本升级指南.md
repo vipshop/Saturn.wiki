@@ -80,11 +80,13 @@ SATURN_CONSOLE_DB_PASSWORD<br/>
 ### 3.2.2配置环境变量
 
 **去除**
+
 因为新版本的Executor是通过Saturn Console的RestAPI，获取ZK地址，因此，此环境变量不需要配置。
 
 VIP_SATURN_ZK_CONNECTION
 
 **增加**
+
 VIP_SATURN_CONSOLE_URI（指向Saturn Console的访问url）
 
 
