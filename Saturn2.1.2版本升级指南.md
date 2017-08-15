@@ -24,7 +24,7 @@ Executor
 ## 3.1 Console升级步骤
 
 ### 3.1.1获取并安装Console的2.1.2版本发布包
-从https://github.com/vipshop/Saturn/releases下载saturn console 2.1.2版本。
+从[Saturn Release](https://github.com/vipshop/Saturn/releases)下载saturn console 2.1.2版本。
 
 
 ### 3.1.2安装mysql，并创建Saturn数据库表
@@ -78,7 +78,7 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 
 ## 3.2 Executor升级步骤
 ### 3.2.1获取并安装Executor的2.1.2版本发布包
-从https://github.com/vipshop/Saturn/releases下载Saturn Executor 2.1.2版本。
+从[Saturn Release](https://github.com/vipshop/Saturn/releases)下载Saturn Executor 2.1.2版本。
 
 
 ### 3.2.2配置环境变量
