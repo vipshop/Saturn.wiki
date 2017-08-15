@@ -49,7 +49,7 @@ REG_CENTER_JSON_PATH
 
 **增加**
 
-VIP_SATURN_CONSOLE_CLUSTER（每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.7节）
+VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.7节_）
 
 **变化**
 
@@ -62,7 +62,7 @@ SATURN_CONSOLE_DB_PASSWORD<br/>
 ### 3.1.5 启动Console
 启动Console
 ### 3.1.6 运行数据迁移
-由于2.1.2版本通过数据库表存放域名和作业配置，因此，需要将当前运行的ZK数据复制到数据库表中。（如果不需要旧数据迁移，可忽略此步骤）
+由于2.1.2版本通过数据库表存放域名和作业配置，因此，需要将当前运行的ZK数据复制到数据库表中。（_如果不需要迁移旧数据，可忽略此步骤_）
 
 * (1).复制域信息<br/>
  进入控制台->注册中心信息->域与集群管理菜单，点击“初始化映射表”，操作完成后即可将ZK的所有域名复制到数据库表中。
