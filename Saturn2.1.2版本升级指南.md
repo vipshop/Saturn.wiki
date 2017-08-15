@@ -20,5 +20,9 @@ ZK client connection/session timeout可通过环境变量配置
 # 3. 升级步骤
 ## 3.1 Console升级步骤
 
+3.1.1获取2.1.2的Console发布包
+从https://github.com/vipshop/Saturn/releases下载最新的saturn console
+具体的安装指南请参考 https://github.com/vipshop/Saturn/wiki/saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bconsole
+
 ## 3.2 Executor升级步骤
 
