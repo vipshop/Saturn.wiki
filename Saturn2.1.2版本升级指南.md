@@ -20,9 +20,15 @@ ZK client connection/session timeout可通过环境变量配置
 # 3. 升级步骤
 ## 3.1 Console升级步骤
 
-3.1.1获取2.1.2的Console发布包
+3.1.1获取并安装2.1.2的Console发布包
 从https://github.com/vipshop/Saturn/releases下载最新的saturn console
-具体的安装指南请参考 https://github.com/vipshop/Saturn/wiki/saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bconsole
+具体的安装指南请参考 [Saturn Console安装指南](https://github.com/vipshop/Saturn/wiki/saturn%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E4%B9%8Bconsole)
+
+3.1.2安装mysql，并创建Saturn数据库表
+
+安装mysql5.0及以上版本，并创建数据库，编码格式为UTF-8
+
+创建数据库表，表结构的定义在db/mysql/saturn_console.sql中
 
 ## 3.2 Executor升级步骤
 
