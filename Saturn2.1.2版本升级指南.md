@@ -42,12 +42,13 @@ ZK client connection/session timeout可通过环境变量配置。
 
 Saturn Console2.1.2版本的环境变量变化如下：
 
-去除：
+**去除**
 REG_CENTER_JSON_PATH
 
-增加：
+**增加**
 
-变化：以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定
+**变化**
+以下的环境变量，在2.1.2版本之前是可选的，在2.1.2版本为必须设定
 
 SATURN_CONSOLE_DB_URL
 SATURN_CONSOLE_DB_USERNAME
