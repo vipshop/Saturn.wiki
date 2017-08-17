@@ -72,7 +72,7 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 * (1).复制域信息<br/>
  进入控制台->注册中心信息->域与集群管理菜单，点击“初始化映射表”，操作完成后即可将ZK的所有域名复制到数据库表中。
 * (2).修改域名的业务组<br/>
- 初始化映射表后，域名是没有业务组信息的，可通过更新数据库表`namespace_zkcluster_mapping`中记录的`name`字段来更新业务组。后续，saturn-console界面将支持修改业务组。
+ 初始化映射表后，域名是没有业务组信息的，可通过更新数据库表namespace_zkcluster_mapping中记录的name字段来更新业务组。后续，saturn-console界面将支持修改业务组。
 * (3).复制作业配置信息<br/>
 通过url进入/export_job_config_page页面，点击“复制全量配置”，操作完成后即可将ZK的所有作业配置信息复制到数据库表中。
 ### 3.1.7 配置Console能进行sharding和Dashboard计算的映射关系
