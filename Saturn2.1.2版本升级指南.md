@@ -93,7 +93,7 @@ VIP_SATURN_ZK_CONNECTION
 
 **增加**
 
-VIP_SATURN_CONSOLE_URI（指向Saturn Console的访问url）
+VIP_SATURN_CONSOLE_URI（指向Saturn Console的访问url，多个使用英文逗号隔开）
 
 **可选**
 
