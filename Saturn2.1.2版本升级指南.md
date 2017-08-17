@@ -31,7 +31,7 @@ Executor
 
 安装mysql5.0及以上版本，并创建数据库，编码格式为UTF-8。
 
-创建数据库表，表结构的定义在https://raw.githubusercontent.com/vipshop/Saturn/doc/sql/saturn-console-2.1.3.sql
+创建数据库表，表结构的定义在https://raw.githubusercontent.com/vipshop/Saturn/doc/sql/saturn-console-2.1.2.sql
 
 ### 3.1.3初始化Zk集群信息
 根据当前的ZK集群，初始化ZK集群信息，参考以下的sql，插入ZK集群信息。有多少个ZK集群，就需要插入对应的数据。
