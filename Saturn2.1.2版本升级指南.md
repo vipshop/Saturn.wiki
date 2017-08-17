@@ -29,7 +29,7 @@ Executor
 
 ### 3.1.2安装mysql，并创建Saturn数据库表
 
-安装mysql5.0及以上版本，并创建数据库，编码格式为UTF-8。
+安装mysql5.0及以上版本，并创建数据库，编码格式为UTF-8。（如果旧版本已经已经安装并使用了数据库，只需要根据2.1.2版本的DDL sql，升级数据库表结构即可）
 
 创建数据库表，表结构的定义在https://raw.githubusercontent.com/vipshop/Saturn/doc/sql/saturn-console-2.1.2.sql
 
