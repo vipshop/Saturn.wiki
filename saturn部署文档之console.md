@@ -24,7 +24,7 @@ jdk >= 1.7
 ## 2.3 下载console ##
 从https://github.com/vipshop/Saturn/releases
 下载最新的saturn console，
-解压得到saturn-console-{version}.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}.jar
+解压得到saturn-console-{version}-exec.jar，将之放到合适的目录，比如/apps/saturn-console/saturn-console-{version}-exec.jar
 
 ## 2.3 准备域配置json文件 ##
 域配置json文件用于定义saturn系统中的组织名，namespace，以及ZK的连接串，格式如下：
