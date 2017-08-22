@@ -61,7 +61,7 @@ zkAddressList: zk连接字符串, 以逗号分隔，指向ZK集群中所有服�
     可通过参数SATURN_CONSOLE_LOG指定日志路径
     cd /apps/saturn-console
     
-    java -DSATURN_CONSOLE_LOG=/apps/saturn-console -jar saturn-console-{version}.jar > ./saturn-console-opensource-start.log 2>&1 &
+    java -DSATURN_CONSOLE_LOG=/apps/saturn-console -jar saturn-console-{version}-exec.jar > ./saturn-console-opensource-start.log 2>&1 &
  
 访问http://{ip}:9088 即可看到saturn控制台。其中ip指的是console安装的机器的IP。
 
