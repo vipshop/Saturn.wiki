@@ -81,10 +81,10 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 ### 3.1.7 复制域和作业数据到数据库（_如果是迁移旧数据，请参考3.1.6）
 (1).手动在表中namespace_zkcluster_mapping添加zk集群与域名的映射关系。
   主要的几个字段：
-   *is_deleted（是否删除，0为正常状态，1为删除状态） <br/>
-   *zk_cluster_key（集群key，对应zk_cluster_info中的zk_cluster_key的值） <br/>
-   *namespace（域名） <br/>
-   *name（业务组，多级域名用/分割，例如/父业务组名/子业务组名） <br/>
+   * is_deleted（是否删除，0为正常状态，1为删除状态） <br/>
+   * zk_cluster_key（集群key，对应zk_cluster_info中的zk_cluster_key的值） <br/>
+   * namespace（域名） <br/>
+   * name（业务组，多级域名用/分割，例如/父业务组名/子业务组名） <br/>
 
 ## 3.2 Executor升级步骤
 ### 3.2.1获取并安装Executor的2.1.2版本发布包
