@@ -75,8 +75,6 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
  初始化映射表后，域名是没有业务组信息的，可通过更新数据库表namespace_zkcluster_mapping中记录的name字段来更新业务组。后续，saturn-console界面将支持修改业务组。
 * (3).复制作业配置信息<br/>
 通过url进入/export_job_config_page页面，点击“复制全量配置”，操作完成后即可将ZK的所有作业配置信息复制到数据库表中。
-### 3.1.7 配置Console能进行sharding和Dashboard计算的映射关系
-通过url进入/system_config页面，参考里面的配置字段说明，配置CONSOLE_ZK_CLUSTER_MAPPING参数。
 
 ### 3.1.7 复制域和作业数据到数据库（_如果是迁移旧数据，请参考3.1.6）
 (1).手动在表中namespace_zkcluster_mapping添加zk集群与域名的映射关系。
@@ -85,6 +83,8 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
    * zk_cluster_key（集群key，对应zk_cluster_info中的zk_cluster_key的值） <br/>
    * namespace（域名） <br/>
    * name（业务组，多级域名用/分割，例如/父业务组名/子业务组名） <br/>
+### 3.1.8 配置Console能进行sharding和Dashboard计算的映射关系
+通过url进入/system_config页面，参考里面的配置字段说明，配置CONSOLE_ZK_CLUSTER_MAPPING参数。
 
 ## 3.2 Executor升级步骤
 ### 3.2.1获取并安装Executor的2.1.2版本发布包
