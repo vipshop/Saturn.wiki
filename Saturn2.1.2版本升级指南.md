@@ -66,8 +66,8 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 
 ### 3.1.5 启动Console
 启动Console
-### 3.1.6 复制域和作业数据到数据库
-由于2.1.2版本通过数据库表存放域名和作业配置，因此，需要将当前运行的ZK数据复制到数据库表中。（_如果不需要迁移旧数据，可忽略此步骤_）
+### 3.1.6 复制域和作业数据到数据库（_如果不需要迁移旧数据，请参考3.1.7）
+由于2.1.2版本通过数据库表存放域名和作业配置，因此，需要将当前运行的ZK数据复制到数据库表中。
 
 * (1).复制域信息<br/>
  进入控制台->注册中心信息->域与集群管理菜单，点击“初始化映射表”，操作完成后即可将ZK的所有域名复制到数据库表中。
@@ -77,6 +77,14 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 通过url进入/export_job_config_page页面，点击“复制全量配置”，操作完成后即可将ZK的所有作业配置信息复制到数据库表中。
 ### 3.1.7 配置Console能进行sharding和Dashboard计算的映射关系
 通过url进入/system_config页面，参考里面的配置字段说明，配置CONSOLE_ZK_CLUSTER_MAPPING参数。
+
+### 3.1.7 复制域和作业数据到数据库（_如果是迁移旧数据，请参考3.1.6）
+(1).手动在表中namespace_zkcluster_mapping添加zk集群与域名的映射关系。
+  主要的几个字段：
+   is_deleted（是否删除，0为正常状态，1为删除状态）
+   zk_cluster_key（集群key，对应zk_cluster_info中的zk_cluster_key的值）
+   namespace（域名）
+   name（业务组，多级域名用/分割，例如/父业务组名/子业务组名）
 
 ## 3.2 Executor升级步骤
 ### 3.2.1获取并安装Executor的2.1.2版本发布包
