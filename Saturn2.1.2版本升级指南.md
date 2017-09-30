@@ -52,7 +52,7 @@ REG_CENTER_JSON_PATH
 
 **增加**
 
-VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.7节_）
+VIP_SATURN_CONSOLE_CLUSTER（_每台Console的集群ID，用来做限定ZK集群的Sharding服务和Dashboard计算，需要配合系统配置一起使用，参考3.1.8节_）
 
 **变化**
 
@@ -77,7 +77,7 @@ SATURN_CONSOLE_DB_PASSWORD (数据库密码)
 通过url进入/export_job_config_page页面，点击“复制全量配置”，操作完成后即可将ZK的所有作业配置信息复制到数据库表中。
 
 ### 3.1.7 复制域和作业数据到数据库（_如果是迁移旧数据，请参考3.1.6）
-(1).手动在表中namespace_zkcluster_mapping添加zk集群与域名的映射关系。
+手动在表中namespace_zkcluster_mapping添加zk集群与域名的映射关系。
   主要的几个字段：
    * is_deleted（是否删除，0为正常状态，1为删除状态） <br/>
    * zk_cluster_key（集群key，对应zk_cluster_info中的zk_cluster_key的值） <br/>
