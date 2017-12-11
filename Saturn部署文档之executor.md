@@ -1,7 +1,7 @@
 # 1 部署前准备 #
 ## 1.1 硬件准备
 
-Linux服务器1台
+Linux服务器1台，其中内存大于8GB，硬盘大于20GB
 
 ## 1.2 软件准备
 
@@ -82,7 +82,7 @@ cd saturn-executor-{version}/bin
 #修改权限
 chmod a+x saturn-executor.sh
 #启动
-./saturn-executor.sh start -n www.abc.com -e executor_001
+./saturn-executor.sh start -n www.abc.com -e executor-0134
 ```
 
 参数描述：
