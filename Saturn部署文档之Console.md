@@ -126,7 +126,7 @@ JDK 1.8:
 -Xmx2G -Xms2G -MetaspaceSize=256m -MaxMetaspaceSize=512m -XX:+UseConcMarkSweepGC -XX:+UseCMSInitiatingOccupancyOnly -XX:CMSInitiatingOccupancyFraction=75 -XX:+ExplicitGCInvokesConcurrent -Xloggc:${HOME}/gc_zk.log -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:ErrorFile=${HOME}/hs_err_%p.log -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=${HOME}
 ```
 
-#### 2.4.2.2 更多参数
+#### 2.4.2.2 启动参数描述
 
 | 参数名                                      | 是否支持环境变量/JVM参数 | 描述                                | 是否必须 |
 | ---------------------------------------- | -------------- | --------------------------------- | ---- |
