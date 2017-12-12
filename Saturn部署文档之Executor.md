@@ -23,7 +23,7 @@ JDK  >= 1.7
 export VIP_SATURN_CONSOLE_URI=http://localhost:9088
 ```
 
-## 2.2 获取executor ##
+## 2.2 获取Executor ##
 
 从https://github.com/vipshop/Saturn/releases 中点击链接获取最新版本的'Executor Zip File'，
 将得到一个saturn-executor-{version}-zip.zip的文件。
@@ -75,7 +75,7 @@ app
 
 实际上，作业所依赖的library（即app目录下的jar）并不需要手工放置到指定路径，还可以通过Saturn的Maven/Gradle插件进行打包，打包后的包(.zip)既包括了Saturn的library也包括了业务library。插件使用指南请参见<TBD>
 
-## 2.4 启动executor ##
+## 2.4 启动Executor ##
 
 ```shell
 cd saturn-executor-{version}/bin
