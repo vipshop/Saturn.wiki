@@ -135,5 +135,5 @@ JDK 1.8:
 | SATURN_CONSOLE_DB_USERNAME               | 都支持            | DB用户名                             | Y    |
 | SATURN_CONSOLE_DB_PASSWORD               | 都支持            | DB密码                                | Y    |
 | SATURN_CONSOLE_LOG                       | 都支持            | 日志目录。默认是/apps/logs/saturn_console | N    |
-| VIP_SATURN_DASHBOARD_REFRESH_INTERVAL_MINUTE | 都支持            | Dashboard后台刷新频率，单位是分钟。默认值是1。      | N    |
+| VIP_SATURN_DASHBOARD_REFRESH_INTERVAL_MINUTE | 都支持            | Dashboard后台刷新频率，单位是分钟。默认值是7。      | N    |
 
