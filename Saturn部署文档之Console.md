@@ -131,9 +131,9 @@ JDK 1.8:
 | 参数名                                      | 是否支持环境变量/JVM参数 | 描述                                | 是否必须 |
 | ---------------------------------------- | -------------- | --------------------------------- | ---- |
 | VIP_SATURN_CONSOLE_CLUSTER               | 都支持            | Console集群id                       | N    |
-| SATURN_CONSOLE_DB_URL                    | 都支持            | DB 连接url                          | Y    |
+| SATURN_CONSOLE_DB_URL                    | 都支持            | DB连接url                          | Y    |
 | SATURN_CONSOLE_DB_USERNAME               | 都支持            | DB用户名                             | Y    |
-| SATURN_CONSOLE_DB_PASSWORD               | 都支持            | 密码                                | Y    |
+| SATURN_CONSOLE_DB_PASSWORD               | 都支持            | DB密码                                | Y    |
 | SATURN_CONSOLE_LOG                       | 都支持            | 日志目录。默认是/apps/logs/saturn_console | N    |
 | VIP_SATURN_DASHBOARD_REFRESH_INTERVAL_MINUTE | 都支持            | Dashboard后台刷新频率，单位是分钟。默认值是1。      | N    |
 
