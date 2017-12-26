@@ -1,9 +1,9 @@
 ## HomeController
 `/console/home`
-* `/namespace_list`
-* `/namespace_info`
+* `/namespace_list` `GET`
+* `/namespace_info` `GET`
 
 ## JobOverviewController
 `/console/job_overview`
-* `/jobs`
-* `/groups`
+* `/jobs` `GET`
+* `/groups` `GET`
