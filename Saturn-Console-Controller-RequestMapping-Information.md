@@ -1,9 +1,9 @@
 ## HomeController
 `/console/home`
-* `/namespace_list` `GET`
-* `/namespace_info` `GET` `@RequestParam(name = "namespace", required = true)`
+* `/namespaces` `GET`
+* `/namespace` `GET` `@RequestParam(name = "namespace", required = true)`
 
 ## JobOverviewController
-`/console/job_overview`
+`/console/job-overview`
 * `/jobs` `GET` `@RequestParam(name = "namespace", required = true)`
 * `/groups` `GET` `@RequestParam(name = "namespace", required = true)`
