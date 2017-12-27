@@ -17,10 +17,10 @@ Uri | Method | RequestParam
 /jobs | GET | **`namespace`**
 /groups | GET | **`namespace`** 
 /depending-jobs | GET | **`namespace`** <br> **`job_name`**
-/depending-jobs-batch | GET | **`namespace`** <br> **`job_names`**
-/depended-jobs | GET | **`namespace`** <br> **`job_name`**
-/depended-jobs-batch | GET | **`namespace`** <br> **`job_names`**
-/enable-job | POST | **`namespace`** <br> **`job_name`**
-/enable-job-batch | POST | **`namespace`** <br> **`job_names`**
-/disable-job | POST | **`namespace`** <br> **`job_name`**
-/disable-job-batch | POST | **`namespace`** <br> **`job_names`**
+/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**
+/depended-jobs | GET | **`namespace`** <br> **`jobName`**
+/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**
+/enable-job | POST | **`namespace`** <br> **`jobName`**
+/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**
+/disable-job | POST | **`namespace`** <br> **`jobName`**
+/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**
