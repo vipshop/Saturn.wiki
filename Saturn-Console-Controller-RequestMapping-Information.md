@@ -1,23 +1,24 @@
+说明：RequestParam参数, 加粗的是必填, 否则是可选
 ## HomeController
 RootPath: `/console/home`
 
-URI | METHOD | PARAMETERS 
+Uri | Method | RequestParam 
 ----|--------| -----
 /namespaces | GET |
-/namespace | GET | @RequestParam(name = "namespace", required = true)
+/namespace | GET | **`namespace`**
 
 ## JobOverviewController
 RootPath: `/console/job-overview`
 
-URI | METHOD | PARAMETERS 
+Uri | Method | RequestParam 
 ----|--------| -----
-/jobs | GET | @RequestParam(name = "namespace", required = true)
-/groups | GET | @RequestParam(name = "namespace", required = true)
-/dependent-jobs | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_name", required = true)
-/dependent-jobs-batch | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_names[]", required = true)
-/depended-jobs | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_name", required = true)
-/depended-jobs-batch | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_names[]", required = true)
-/enable-job | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_name", required = true)
-/enable-job-batch | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_names[]", required = true)
-/disable-job | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_name", required = true)
-/disable-job-batch | GET | @RequestParam(name = "namespace", required = true) <br> @RequestParam(name = "job_names[]", required = true)
+/jobs | GET | **`namespace`**
+/groups | GET | **`namespace`** 
+/dependent-jobs | GET | **`namespace`** <br> **`job_name`**
+/dependent-jobs-batch | GET | **`namespace`** <br> **`job_names[]`**
+/depended-jobs | GET | **`namespace`** <br> **`job_name`**
+/depended-jobs-batch | GET | **`namespace`** <br> **`job_names[]`**
+/enable-job | GET | **`namespace`** <br> **`job_name`**
+/enable-job-batch | GET | **`namespace`** <br> **`job_names[]`**
+/disable-job | GET | **`namespace`** <br> **`job_name`**
+/disable-job-batch | GET | **`namespace`** <br> **`job_names[]`**
