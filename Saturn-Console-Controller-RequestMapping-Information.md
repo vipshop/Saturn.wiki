@@ -17,10 +17,10 @@ Uri | Method | RequestParam
 /jobs | GET | **`namespace`**
 /groups | GET | **`namespace`** 
 /depending-jobs | GET | **`namespace`** <br> **`job_name`**
-/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**
+/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔多个jobName)
 /depended-jobs | GET | **`namespace`** <br> **`jobName`**
-/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**
+/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔多个jobName)
 /enable-job | POST | **`namespace`** <br> **`jobName`**
-/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**
+/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔多个jobName)
 /disable-job | POST | **`namespace`** <br> **`jobName`**
-/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**
+/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔多个jobName)
