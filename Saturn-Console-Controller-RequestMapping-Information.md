@@ -12,7 +12,7 @@ Uri | Method | RequestParam
 ## JobOverviewController
 RootPath: `/console/job-overview`
 
-Uri | Method | RequestParam | Desc 
+Uri | Method | RequestParam | Description 
 ----|--------| -------------| ---- 
 /jobs | GET | **`namespace`** |
 /groups | GET | **`namespace`** |
