@@ -14,8 +14,8 @@ Uri | Method | RequestParam
 ----|--------| -----
 /jobs | GET | **`namespace`**
 /groups | GET | **`namespace`** 
-/dependent-jobs | GET | **`namespace`** <br> **`job_name`**
-/dependent-jobs-batch | GET | **`namespace`** <br> **`job_names`**
+/depending-jobs | GET | **`namespace`** <br> **`job_name`**
+/depending-jobs-batch | GET | **`namespace`** <br> **`job_names`**
 /depended-jobs | GET | **`namespace`** <br> **`job_name`**
 /depended-jobs-batch | GET | **`namespace`** <br> **`job_names`**
 /enable-job | POST | **`namespace`** <br> **`job_name`**
