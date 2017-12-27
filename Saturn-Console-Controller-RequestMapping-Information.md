@@ -12,15 +12,15 @@ Uri | Method | RequestParam
 ## JobOverviewController
 RootPath: `/console/job-overview`
 
-Uri | Method | RequestParam 
-----|--------| -----
-/jobs | GET | **`namespace`**
-/groups | GET | **`namespace`** 
-/depending-jobs | GET | **`namespace`** <br> **`jobName`**
-/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔)
-/depended-jobs | GET | **`namespace`** <br> **`jobName`**
-/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔)
-/enable-job | POST | **`namespace`** <br> **`jobName`**
-/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔)
-/disable-job | POST | **`namespace`** <br> **`jobName`**
-/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔)
+Uri | Method | RequestParam | Desc 
+----|--------| -------------| ---- 
+/jobs | GET | **`namespace`** |
+/groups | GET | **`namespace`** |
+/depending-jobs | GET | **`namespace`** <br> **`jobName`** | 获取该作业依赖的作业
+/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/depended-jobs | GET | **`namespace`** <br> **`jobName`** | 获取依赖该作业的作业
+/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/enable-job | POST | **`namespace`** <br> **`jobName`** |
+/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/disable-job | POST | **`namespace`** <br> **`jobName`** |
+/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
