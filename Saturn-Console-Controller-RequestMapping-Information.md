@@ -17,14 +17,14 @@ Uri | Method | RequestParam | Description
 /jobs | GET | **`namespace`** |
 /groups | GET | **`namespace`** |
 /depending-jobs | GET | **`namespace`** <br> **`jobName`** | 获取该作业依赖的作业
-/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/depending-jobs-batch | GET | **`namespace`** <br> **`jobNames`** |
 /depended-jobs | GET | **`namespace`** <br> **`jobName`** | 获取依赖该作业的作业
-/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/depended-jobs-batch | GET | **`namespace`** <br> **`jobNames`** |
 /enable-job | POST | **`namespace`** <br> **`jobName`** |
-/enable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/enable-job-batch | POST | **`namespace`** <br> **`jobNames`** |
 /disable-job | POST | **`namespace`** <br> **`jobName`** |
-/disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/disable-job-batch | POST | **`namespace`** <br> **`jobNames`** |
 /remove-job | POST | **`namespace`** <br> **`jobName`** |
-/remove-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/remove-job-batch | POST | **`namespace`** <br> **`jobNames`** |
 /online-executors | GET | **`namespace`** | 获取该域下所有在线的Executor，用于批量选择优先Executor
-/set-prefer-executors-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) <br> **`preferList`**(英文逗号分隔) | 批量设置作业的优先Executor
+/set-prefer-executors-batch | POST | **`namespace`** <br> **`jobNames`** <br> **`preferList`** | 批量设置作业的优先Executor
