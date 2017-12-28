@@ -24,3 +24,5 @@ Uri | Method | RequestParam | Description
 /enable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
 /disable-job | POST | **`namespace`** <br> **`jobName`** |
 /disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/remove-job | POST | **`namespace`** <br> **`jobName`** |
+/remove-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
