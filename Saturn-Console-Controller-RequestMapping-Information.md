@@ -26,3 +26,5 @@ Uri | Method | RequestParam | Description
 /disable-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
 /remove-job | POST | **`namespace`** <br> **`jobName`** |
 /remove-job-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) |
+/online-executors | GET | **`namespace`** | 获取该域下所有在线的Executor，用于批量选择优先Executor
+/set-prefer-executors-batch | POST | **`namespace`** <br> **`jobNames`**(英文逗号分隔) <br> **`preferList`** | 批量设置作业的优先Executor
