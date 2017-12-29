@@ -28,6 +28,7 @@ RootPath: `/console/job-overview`
 | /remove-job-batch           | POST   | **`namespace`** <br> **`jobNames`**      |                                     |
 | /online-executors           | GET    | **`namespace`**                          | 获取该域下所有在线的Executor，用于批量选择优先Executor |
 | /set-prefer-executors-batch | POST   | **`namespace`** <br> **`jobNames`** <br> **`preferList`** | 批量设置作业的优先Executor                   |
+| /add-job | POST | **`namespace`** <br> **`JobConfig`** |
 
 ## ExecutorOverviewController
 
