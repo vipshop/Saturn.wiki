@@ -6,4 +6,3 @@ Organizations using Saturn
 - [海尔互金](https://www.hairongyi.com)
 - [酷狗]
 - [YY]
-- [乐信]
