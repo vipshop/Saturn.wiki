@@ -38,6 +38,8 @@ RootPath: `/console/executor-overview`
 | Uri     | Method | RequestParam    | Description |
 | ------- | ------ | --------------- | ----------- |
 | /executors   | GET    | **`namespace`** |      获取所有executors       |
-| /executor-allocation | GET    | **`namespace`** <br> **`jobName`**  |      获取作业分片分配       |
-| /traffic        |    POST    |   **`namespace`** <br> **`jobName`** <br> **`operation`**              |   摘取流量(operation=extract)及流量恢复(operation=recover)          |
+| /executor-allocation | GET    | **`namespace`** <br> **`executorName`**  |      获取作业分片分配       |
+| /traffic        |    POST    |   **`namespace`** <br> **`executorName`** <br> **`operation`**              |   摘取流量(operation=extract)及流量恢复(operation=recover)          |
 | /shard-all   | POST    | **`namespace`** |      一键重排       |
+| /remove-executor  | POST    |  **`namespace`** <br> **`executorName`**  |      移除离线的executor       |
+| /remove-executor-batch  | POST    |  **`namespace`** <br> **`executorNames`**  |      批量移除离线的executor       |
