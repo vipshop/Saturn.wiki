@@ -42,4 +42,6 @@ RootPath: `/console/executor-overview`
 | /traffic        |    POST    |   **`namespace`** <br> **`executorName`** <br> **`operation`**              |   摘取流量(operation=extract)及流量恢复(operation=recover)          |
 | /shard-all   | POST    | **`namespace`** |      一键重排       |
 | /remove-executor  | POST    |  **`namespace`** <br> **`executorName`**  |      移除离线的executor       |
-| /remove-executor-batch  | POST    |  **`namespace`** <br> **`executorNames`**  |      批量移除离线的executor       | /dump  | POST    |  **`namespace`** <br> **`executorName`**  |      一键dump（threaddump，gc.log备份）
+| /remove-executor-batch  | POST    |  **`namespace`** <br> **`executorNames`**  |      批量移除离线的executor| 
+| /dump  | POST    |  **`namespace`** <br> **`executor`**  |一键dump，包括threaddump和gc.log      |       
+
