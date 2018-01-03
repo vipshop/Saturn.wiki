@@ -29,6 +29,8 @@ RootPath: `/console/job-overview`
 | /online-executors           | GET    | **`namespace`**                          | 获取该域下所有在线的Executor，用于批量选择优先Executor |
 | /set-prefer-executors-batch | POST   | **`namespace`** <br> **`jobNames`** <br> **`preferList`** | 批量设置作业的优先Executor                   |
 | /add-job | POST | **`namespace`** <br> **`JobConfig`**(jobType, jobName, jobClass, cron, shardingTotalCount, shardingItemParameters, description) |
+| /import-jobs | POST | **`namespace`** <br> **`file`** | 导入作业 |
+| /export-jobs | GET | **`namespace`** | 导出作业 |
 
 ## ExecutorOverviewController
 
@@ -44,4 +46,3 @@ RootPath: `/console/executor-overview`
 | /remove-executor  | POST    |  **`namespace`** <br> **`executorName`**  |      移除离线的executor       |
 | /remove-executor-batch  | POST    |  **`namespace`** <br> **`executorNames`**  |      批量移除离线的executor| 
 | /dump  | POST    |  **`namespace`** <br> **`executorName`**  |一键dump，包括threaddump和gc.log      |       
-
