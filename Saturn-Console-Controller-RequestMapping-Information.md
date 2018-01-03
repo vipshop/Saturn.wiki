@@ -31,6 +31,7 @@ RootPath: `/console/job-overview`
 | /add-job | POST | **`namespace`** <br> **`JobConfig`**(jobType, jobName, jobClass, cron, shardingTotalCount, shardingItemParameters, description) |
 | /import-jobs | POST | **`namespace`** <br> **`file`** | 导入作业 |
 | /export-jobs | GET | **`namespace`** | 导出作业 |
+| /export-jobs-template | GET |  | 下载导入作业模版 |
 
 ## ExecutorOverviewController
 
