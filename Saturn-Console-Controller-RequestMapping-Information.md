@@ -49,3 +49,13 @@ RootPath: `/console/executor-overview`
 | /remove-executor  | POST    |  **`namespace`** <br> **`executorName`**  |      移除离线的executor       |
 | /remove-executor-batch  | POST    |  **`namespace`** <br> **`executorNames`**  |      批量移除离线的executor| 
 | /dump  | POST    |  **`namespace`** <br> **`executorName`**  |一键dump，包括threaddump和gc.log      |       
+
+## JobExecutionController
+
+RootPath: `/console/job/execution`
+
+
+| Uri     | Method | RequestParam    | Description |
+| ------- | ------ | --------------- | ----------- |
+| /status   | GET    | **`namespace`** <br> **`jobName`**  |      获取作业运行状态       |
+   
