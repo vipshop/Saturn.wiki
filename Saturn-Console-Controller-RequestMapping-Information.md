@@ -32,6 +32,8 @@ RootPath: `/console/job-overview`
 | /import-jobs | POST | **`namespace`** <br> **`file`** | 导入作业 |
 | /export-jobs | GET | **`namespace`** | 导出作业 |
 | /export-jobs-template | GET |  | 下载导入作业模版 |
+| /job-config | GET | **`namespace`** <br> **`jobName`** | 获取作业配置 |
+| /job-config | POST | **`namespace`** <br> **`JobConfig`** | 更新作业配置 |
 
 ## ExecutorOverviewController
 
