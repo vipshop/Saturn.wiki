@@ -58,4 +58,5 @@ RootPath: `/console/job/execution`
 | Uri     | Method | RequestParam    | Description |
 | ------- | ------ | --------------- | ----------- |
 | /status   | GET    | **`namespace`** <br> **`jobName`**  |      获取作业运行状态       |
+| /log   | GET    | **`namespace`** <br> **`jobName`** <br> **`jobItem`**  |      获取作业日志信息       |
    
