@@ -34,10 +34,10 @@ RootPath: `/console/job-overview`
 | /export-jobs-template | GET |  | 下载导入作业模版 |
 
 ## JobConfigController
-
 RootPath: `/console/job-detail/config`
 
 | Uri     | Method | RequestParam    | Description |
+| ------- | ------ | --------------- | ----------- |
 | /get-config | GET | **`namespace`** <br> **`jobName`** | 获取作业配置 |
 | /update-config | POST | **`namespace`** <br> **`JobConfig`** | 更新作业配置 |
 
