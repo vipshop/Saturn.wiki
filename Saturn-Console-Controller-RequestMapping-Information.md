@@ -32,8 +32,14 @@ RootPath: `/console/job-overview`
 | /import-jobs | POST | **`namespace`** <br> **`file`** | 导入作业 |
 | /export-jobs | GET | **`namespace`** | 导出作业 |
 | /export-jobs-template | GET |  | 下载导入作业模版 |
-| /job-config | GET | **`namespace`** <br> **`jobName`** | 获取作业配置 |
-| /job-config | POST | **`namespace`** <br> **`JobConfig`** | 更新作业配置 |
+
+## JobConfigController
+
+RootPath: `/console/job-detail/config`
+
+| Uri     | Method | RequestParam    | Description |
+| /get-config | GET | **`namespace`** <br> **`jobName`** | 获取作业配置 |
+| /update-config | POST | **`namespace`** <br> **`JobConfig`** | 更新作业配置 |
 
 ## ExecutorOverviewController
 
