@@ -12,6 +12,7 @@ They are:
 * Tester: Gilbert Guo (360578526@qq.com)
 * Tester: Ivy Li (lixiaojuan2009@gmail.com)                     
 * Tester: Lan Jian (569232646@qq.com)
+* Front end: Gier Cai (782830164@qq.com)
 
 Special consultant Architects from vip.com:
 * Calvin Xiao (228013@qq.com)
