@@ -6,3 +6,6 @@ Organizations using Saturn
 - [海尔互金](https://www.hairongyi.com)
 - [酷狗]
 - [YY]
+- <img src="https://xwbank.com/images/logo.png" alt="新网银行" width="140px"/>
+- <img src="https://a1.xystatic.com/www/assets2/pc/img/common/logo.png?v=1.1" alt="小赢理财" width="140px"/>
+
