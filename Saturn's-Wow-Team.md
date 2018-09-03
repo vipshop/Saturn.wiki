@@ -8,6 +8,7 @@ They are:
 * Developer: Juanying Yang (531948963@qq.com)                   
 * Developer: Jeff Zhu (ooniki@163.com)
 * Developer: Timmy Hu (33457178@qq.com)
+* Developer: Ray Leung (241217629@qq.com)
 * Docker Developer: Jamin Li (jaminlai@163.com)
 * Tester: Gilbert Guo (360578526@qq.com)
 * Tester: Ivy Li (lixiaojuan2009@gmail.com)                     
