@@ -11,4 +11,5 @@ Organizations using Saturn
 - <img src="https://xwbank.com/images/logo.png" alt="新网银行" width="140px"/>
 - <img src="https://a1.xystatic.com/www/assets2/pc/img/common/logo.png?v=1.1" alt="小赢理财" width="140px"/>
 - [量富征信](http://www.liangfuzhengxin.com/)<img src="https://user-images.githubusercontent.com/26086083/45672347-835a8b00-bb5a-11e8-9185-6ab2f920eb25.png"/>
+- [航美在线](http://www.ihangmei.com/)<img src="http://www.ihangmei.com/images/logo.png">
 
