@@ -3,9 +3,10 @@ Organizations using Saturn
 
 下面排名不分先后
 
-- [CSAIR](http://www.csair.com)<img src="https://www.csair.com/headfoot/cn/images/logo.png" width="140px">
+- [唯品会](https://www.vip.com/)<img src="https://b.appsimg.com/2017/08/31/540/1504164551874.png" width="140px"/>
+- [CSAIR](http://www.csair.com)<img src="https://www.csair.com/headfoot/cn/images/logo.png" width="140px"/>
 - [掌贝](http://www.yunnex.com/)<img src="http://www.yunnex.com/themes/simplebootx/Public/images/logo.png" />
-- [海尔互金](https://www.hairongyi.com)
+- [海融易](https://www.hairongyi.com)<img src="https://www.hairongyi.com/hryv2/img/index_new/logo.png" width="140px"/>
 - [酷狗]
 - [YY]
 - [新网银行](https://xwbank.com/)<img src="https://xwbank.com/images/logo.png" alt="新网银行" width="140px"/>
