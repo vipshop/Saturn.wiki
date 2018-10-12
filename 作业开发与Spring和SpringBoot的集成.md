@@ -331,7 +331,7 @@ b. 注册EmbeddedSpringSaturnApplication
 ```
 package com.vip.saturn.demo;
 
-import com.vip.saturn.job.embed.spring.EmbeddedSpringSaturnApplication;
+import com.vip.saturn.embed.spring.EmbeddedSpringSaturnApplication;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
