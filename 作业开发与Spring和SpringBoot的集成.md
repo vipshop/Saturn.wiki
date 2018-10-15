@@ -232,7 +232,7 @@ b. 创建saturn.properties文件，定义app.class为SaturnApplication的spring�
 ```
 app.class=com.vip.saturn.demo.Application
 ```
-c. 自定义的实现类集成GenericSpringSaturnApplication
+c. 自定义的实现类继承GenericSpringSaturnApplication
 ```
 package com.vip.saturn.demo;
 
@@ -279,7 +279,7 @@ b. 创建saturn.properties文件，定义app.class为SaturnApplication的springb
 ```
 app.class=com.vip.saturn.demo.Application
 ```
-c. 自定义的实现类集成GenericSpringSaturnApplication
+c. 自定义的实现类继承GenericSpringSaturnApplication
 ```
 package com.vip.saturn.demo;
 
