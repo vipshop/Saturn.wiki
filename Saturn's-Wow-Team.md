@@ -4,9 +4,9 @@ This team is built not only with coders,but also other roles.
 They are:
 * Architect & Dev Leader: Dylan Xue (dylan_xueke@hotmail.com)   
 * Developer: Chembo Huang (chemboking@qq.com)                   
-* Developer: Xiaopeng He (hebelala@qq.com)                      
+* Developer: Xiaopeng He (hebelala) (hebelala@qq.com)                      
 * Developer: Juanying Yang (531948963@qq.com)                   
-* Developer: Jeff Zhu (ooniki@163.com)
+* Developer: Jeff Zhu (kfchu) (ooniki@163.com)
 * Developer: Timmy Hu (33457178@qq.com)
 * Developer: Ray Leung (241217629@qq.com)
 * Docker Developer: Jamin Li (jaminlai@163.com)
